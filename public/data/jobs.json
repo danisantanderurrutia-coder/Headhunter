@@ -1,33 +1,5 @@
 [
   {
-    "id": "univie-1453458833",
-    "title": "PhD Position: Analyzing Polymer Degradation by Soil Enzymes",
-    "company": "Universität Wien",
-    "location": "Viena, Austria",
-    "country": "Austria",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://jobs.univie.ac.at/job/PhD-Position-Analyzing-Polymer-Degradation-by-Soil-Enzymes/1453458833/",
-    "sourceId": "src-univie-praedoc",
-    "sourceName": "Universität Wien Job Portal",
-    "publishedDate": "02.11.2026",
-    "rawDescription": "Convocatoria académica Universität Wien: PhD Position: Analyzing Polymer Degradation by Soil Enzymes. Detalles: PhD Position: Analyzing Polymer Degradation by Soil Enzymes PhD Position: Analyzing Polymer Degradation by Soil Enzymes 91 Centre for Microbiology and Environmental Systems Science 02.11.2026 Prae Doc 91 Centre for Microbiology and Environmental Systems Science 02.11.2026",
-    "requirements": [
-      "Master / PhD Degree",
-      "Research proposal / scientific background"
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:23",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "soil"
-    ],
-    "deadline": "Ver detalles en convocatoria",
-    "salary": "Kollektivvertrag für die Universitäten (TV-UG § 26 / B1 Praedoc ca. 3.578 €/mes)"
-  },
-  {
     "id": "ethz-jVJ4V3umHpD8k9nG4x",
     "title": "Geospatial AI Research Engineer",
     "company": "ETH Zürich",
@@ -38,7 +10,7 @@
     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_jVJ4V3umHpD8k9nG4x",
     "sourceId": "src-ethz-jobs",
     "sourceName": "ETH Zürich Job Board",
-    "publishedDate": "2026-11-30",
+    "publishedDate": "2026-12-02",
     "rawDescription": "ETH Zürich Vacancy: Geospatial AI Research Engineer. Geospatial AI Research Engineer | 100%, Zurich, fixed-term | 30.11.2026 | ETH Swiss GeoLab",
     "requirements": [
       "Doctorate / Master Degree in Environmental or Earth Sciences",
@@ -46,7 +18,7 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -66,7 +38,7 @@
     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_aeloET1t4I7y99lddS",
     "sourceId": "src-ethz-jobs",
     "sourceName": "ETH Zürich Job Board",
-    "publishedDate": "2026-11-30",
+    "publishedDate": "2026-12-02",
     "rawDescription": "ETH Zürich Vacancy: Two Doctoral Positions in the SNSF Research Project \"From Homes to Habitat – Swiss Housing Cooperatives as Agents of Socio-Ecological Transition\". Two Doctoral Positions in the SNSF Research Project \"From Homes to Habitat – Swiss Housing Cooperatives as Agents of Socio-Ecological Transition\" | 100%, Zurich, fixed-term | 06.11.2026 | ETH Wohnforum – Centre for Research on Architecture, Society & the Built Environment",
     "requirements": [
       "Doctorate / Master Degree in Environmental or Earth Sciences",
@@ -74,7 +46,7 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -94,7 +66,7 @@
     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_VHL83kyFBbwBQD0AfO",
     "sourceId": "src-ethz-jobs",
     "sourceName": "ETH Zürich Job Board",
-    "publishedDate": "2026-11-30",
+    "publishedDate": "2026-12-02",
     "rawDescription": "ETH Zürich Vacancy: Doctoral Position: 3D scene reconstruction and multi-modal sensing for digital twins of stone-built heritage. Doctoral Position: 3D scene reconstruction and multi-modal sensing for digital twins of stone-built heritage | 100%, Zurich, fixed-term | 02.11.2026 | Institute of Geodesy and Photogrammetry",
     "requirements": [
       "Doctorate / Master Degree in Environmental or Earth Sciences",
@@ -102,41 +74,13 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
       "digital\\s+twins?"
     ],
     "deadline": "02.11.2026",
-    "salary": "ETH Scale (Predoc ca. 60.000 - 85.000 CHF / Postdoc ca. 85.000 - 115.000 CHF)"
-  },
-  {
-    "id": "ethz-SbmISbke8WdGnkbzJk",
-    "title": "Doctoral Position in Groundwater Microbial and Viral Ecology and Environmental Bioinformatics",
-    "company": "ETH Zürich",
-    "location": "Zürich / Basel, Suiza",
-    "country": "Suiza",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_SbmISbke8WdGnkbzJk",
-    "sourceId": "src-ethz-jobs",
-    "sourceName": "ETH Zürich Job Board",
-    "publishedDate": "2026-11-30",
-    "rawDescription": "ETH Zürich Vacancy: Doctoral Position in Groundwater Microbial and Viral Ecology and Environmental Bioinformatics. Doctoral Position in Groundwater Microbial and Viral Ecology and Environmental Bioinformatics | 100%, Zurich, fixed-term | 27.10.2026 | Department of Earth and Planetary Sciences (D-EAPS)",
-    "requirements": [
-      "Doctorate / Master Degree in Environmental or Earth Sciences",
-      "ETH Domain Standards"
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "ecolog"
-    ],
-    "deadline": "27.10.2026",
     "salary": "ETH Scale (Predoc ca. 60.000 - 85.000 CHF / Postdoc ca. 85.000 - 115.000 CHF)"
   },
   {
@@ -150,7 +94,7 @@
     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_TIiC0vSwRKzG8cjCb4",
     "sourceId": "src-ethz-jobs",
     "sourceName": "ETH Zürich Job Board",
-    "publishedDate": "2026-11-30",
+    "publishedDate": "2026-12-02",
     "rawDescription": "ETH Zürich Vacancy: PhD Position in Digital Twins of Embryonic Development. PhD Position in Digital Twins of Embryonic Development | 100%, Basel, fixed-term | 05.10.2026 | Department of Biosystems Science and Engineering (D-BSSE) Computational Biology Group",
     "requirements": [
       "Doctorate / Master Degree in Environmental or Earth Sciences",
@@ -158,7 +102,7 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -178,7 +122,7 @@
     "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_eMp6VK8Hmtj3lkloXX",
     "sourceId": "src-ethz-jobs",
     "sourceName": "ETH Zürich Job Board",
-    "publishedDate": "2026-11-30",
+    "publishedDate": "2026-12-02",
     "rawDescription": "ETH Zürich Vacancy: PhD Position in Computational Methods for Digital Twins of Embryonic Development & Disease. PhD Position in Computational Methods for Digital Twins of Embryonic Development & Disease | 100%, Basel, fixed-term | 05.10.2026 | Department of Biosystems Science and Engineering (D-BSSE), Computational Biology Group",
     "requirements": [
       "Doctorate / Master Degree in Environmental or Earth Sciences",
@@ -186,41 +130,13 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
       "digital\\s+twins?"
     ],
     "deadline": "05.10.2026",
-    "salary": "ETH Scale (Predoc ca. 60.000 - 85.000 CHF / Postdoc ca. 85.000 - 115.000 CHF)"
-  },
-  {
-    "id": "ethz-xoycY0syftRiptDI1A",
-    "title": "Labormitarbeiter:in im Bereich Werkstoffe, Korrosion und Dauerhaftigkeit (m/w/d)",
-    "company": "ETH Zürich",
-    "location": "Zürich / Basel, Suiza",
-    "country": "Suiza",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_xoycY0syftRiptDI1A",
-    "sourceId": "src-ethz-jobs",
-    "sourceName": "ETH Zürich Job Board",
-    "publishedDate": "2026-11-30",
-    "rawDescription": "ETH Zürich Vacancy: Labormitarbeiter:in im Bereich Werkstoffe, Korrosion und Dauerhaftigkeit (m/w/d). Labormitarbeiter:in im Bereich Werkstoffe, Korrosion und Dauerhaftigkeit (m/w/d) | 80%-100%, Zürich, unbefristet | 01.10.2026 | Institut für Baustoffe am Departement für Bau (D-BAUG), Umwelt und Geomatik",
-    "requirements": [
-      "Doctorate / Master Degree in Environmental or Earth Sciences",
-      "ETH Domain Standards"
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "umwelt"
-    ],
-    "deadline": "01.10.2026",
     "salary": "ETH Scale (Predoc ca. 60.000 - 85.000 CHF / Postdoc ca. 85.000 - 115.000 CHF)"
   },
   {
@@ -234,49 +150,21 @@
     "url": "https://uni-freiburg.de/stellenangebot/00005262",
     "sourceId": "src-uni-freiburg",
     "sourceName": "University of Freiburg Stellenangebote",
-    "publishedDate": "2026-11-30",
-    "rawDescription": "Universität Freiburg Ausschreibung: PhD position in ecology (m/f/d). PhD position in ecology (m/f/d) | The Chair of Nature Conservation and Landscape Ecology is seeking a highly motivated and enthusiastic PhD candidate (m/f/d/x). PhD position in ecology (m/f/d) | Nur noch 6 Tage | Teilzeit | Forschung und Lehre | Bewerbungsfrist: | 6. Dezember 2026 | Kennziffer: 00005262 | Veröffentlicht: | 6. November 2026 | mehr erfahren",
+    "publishedDate": "2026-12-02",
+    "rawDescription": "Universität Freiburg Ausschreibung: PhD position in ecology (m/f/d). PhD position in ecology (m/f/d) | The Chair of Nature Conservation and Landscape Ecology is seeking a highly motivated and enthusiastic PhD candidate (m/f/d/x). PhD position in ecology (m/f/d) | Nur noch 4 Tage | Teilzeit | Forschung und Lehre | Bewerbungsfrist: | 6. Dezember 2026 | Kennziffer: 00005262 | Veröffentlicht: | 6. November 2026 | mehr erfahren",
     "requirements": [
       "Master / PhD in Environmental Sciences, Forestry, Ecology, or Climate Dynamics",
       "Kennziffer: 00005262"
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
       "ecolog"
     ],
     "deadline": "6. Dezember 2026",
-    "salary": "TV-L E13 (Baden-Württemberg)"
-  },
-  {
-    "id": "freiburg-00005251",
-    "title": "Project Manager (m/f/d/x)",
-    "company": "Albert-Ludwigs-Universität Freiburg",
-    "location": "Friburgo de Brisgovia (Baden-Württemberg), Alemania",
-    "country": "Alemania",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://uni-freiburg.de/stellenangebot/00005251",
-    "sourceId": "src-uni-freiburg",
-    "sourceName": "University of Freiburg Stellenangebote",
-    "publishedDate": "2026-11-30",
-    "rawDescription": "Universität Freiburg Ausschreibung: Project Manager (m/f/d/x). Project Manager (m/f/d/x) | The Chair of Nature Conservation and Landscape Ecology is looking for a motivated and well-organized Project Manager (m/f/d) to support the scientific coordination and administrative management of the second phase of the DFG Research Unit MultiTroph. Project Manager (m/f/d/x) | Letzter Tag | Vollzeit | Forschung und Lehre | Wissenschaftsmanagement | Bewerbungsfrist: | 30. November 2026 | Kennziffer: 00005251 | Veröffentlicht: | 26. Oktober 2026 | mehr erfahren",
-    "requirements": [
-      "Master / PhD in Environmental Sciences, Forestry, Ecology, or Climate Dynamics",
-      "Kennziffer: 00005251"
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "ecolog"
-    ],
-    "deadline": "30. November 2026",
     "salary": "TV-L E13 (Baden-Württemberg)"
   },
   {
@@ -290,7 +178,7 @@
     "url": "https://apply.refline.ch/673277/1426/pub/1/index.html",
     "sourceId": "src-eawag-swiss",
     "sourceName": "Eawag Job Portal (ETH Domain)",
-    "publishedDate": "2026-11-30",
+    "publishedDate": "2026-12-02",
     "rawDescription": "Convocatoria Eawag (Dominio ETH): Senior Research Infrastructure & Software-Engineer (m/w/d) im Umweltbereich (80-100%). Senior Research Infrastructure & Software-Engineer (m/w/d) im Umweltbereich (80-100%) 80% - 100% 19.11.2026 23.12.2026 SESC4398",
     "requirements": [
       "Master / PhD in Hydrology, Limnology, Environmental Sciences or Biogeochemistry",
@@ -298,7 +186,7 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -308,83 +196,115 @@
     "salary": "ETH Domain Salary Scale (80.000 - 110.000 CHF según grado)"
   },
   {
-    "id": "bund--6011955401084525500",
-    "title": "Schulpsychologin oder Schulpsychologe (m/w/d)",
-    "company": "Staatliches Schulamt für den Schwalm-Eder-Kreis und den Landkreis Waldeck-Frankenberg",
-    "location": "34560 Fritzlar",
+    "id": "bund-1112444188365407659",
+    "title": "Wiss. Mitarbeiter/in (m/w/d) Projekt Fortbildung Landwirtschaft",
+    "company": "Hessisches Landesamt für Naturschutz, Umwelt und Geologie",
+    "location": "35578 Wetzlar",
     "country": "Alemania",
     "isBilbaoLocation": false,
     "isRemote": false,
-    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1516993.html#track=feed-jobs",
+    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/12/1517785.html#track=feed-jobs",
     "sourceId": "src-bund-rss",
     "sourceName": "service.bund.de (Sector Público Alemán)",
-    "publishedDate": "Fri, 27 Nov 2026",
-    "rawDescription": "Arbeitgeber: Staatliches Schulamt für den Schwalm-Eder-Kreis und den Landkreis Waldeck-Frankenberg Ort: 34560 Fritzlar Bewerbungsfrist: 28.12.2026 00:00 Veröffentlichungsende: 29.12.2026 00:00",
+    "publishedDate": "Tue, 1 Dec 2026 ",
+    "rawDescription": "Arbeitgeber: Hessisches Landesamt für Naturschutz, Umwelt und Geologie Ort: 35578 Wetzlar Bewerbungsfrist: 03.01.2027 00:00 Veröffentlichungsende: 04.01.2027 00:00",
     "requirements": [
       "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
       "Bewerbung über interamt.de / service.bund.de"
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
-      "wald",
+      "umwelt",
       "r"
     ],
-    "deadline": "28.12.2026 00:00",
+    "deadline": "03.01.2027 00:00",
     "salary": "TVöD Bund / TV-L (E13 / E14)"
   },
   {
-    "id": "bund-4026479593153172929",
-    "title": "Mitarbeiterin oder Mitarbeiter im Referat IX 20 Grundsatzangelegenheiten der Landwirtschaft und Agrarpolitik (m/w/d)",
-    "company": "Ministerium für Landwirtschaft, ländliche Räume, Europa und Verbraucherschutz des Landes Schleswig-Holstein",
-    "location": "24103 Kiel",
+    "id": "bund-5970710825997199264",
+    "title": "Hilfskraft im Labor und Amtlichen Fachassistenten  (m/w/d)",
+    "company": "Ministerium für Umwelt, Klima, Mobilität, Agrar und Verbraucherschutz-Saarland",
+    "location": "66115 Saarbrücken",
     "country": "Alemania",
     "isBilbaoLocation": false,
     "isRemote": false,
-    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1516990.html#track=feed-jobs",
+    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/12/1517721.html#track=feed-jobs",
     "sourceId": "src-bund-rss",
     "sourceName": "service.bund.de (Sector Público Alemán)",
-    "publishedDate": "Fri, 27 Nov 2026",
-    "rawDescription": "Arbeitgeber: Ministerium für Landwirtschaft, ländliche Räume, Europa und Verbraucherschutz des Landes Schleswig-Holstein Ort: 24103 Kiel Bewerbungsfrist: 13.12.2026 00:00 Veröffentlichungsende: 14.12.2026 00:00",
+    "publishedDate": "Tue, 1 Dec 2026 ",
+    "rawDescription": "Arbeitgeber: Ministerium für Umwelt, Klima, Mobilität, Agrar und Verbraucherschutz-Saarland Ort: 66115 Saarbrücken Bewerbungsfrist: 03.01.2027 00:00 Veröffentlichungsende: 04.01.2027 00:00",
     "requirements": [
       "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
       "Bewerbung über interamt.de / service.bund.de"
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
+      "klima",
+      "umwelt",
       "agrar",
       "r"
     ],
-    "deadline": "13.12.2026 00:00",
+    "deadline": "03.01.2027 00:00",
     "salary": "TVöD Bund / TV-L (E13 / E14)"
   },
   {
-    "id": "bund-2489671943229175897",
-    "title": "Wissenschaftliche/r Mitarbeiter/in (w/m/d) Öffentliches Recht, insb. Verwaltungs- und Umweltrecht",
-    "company": "Universität Greifswald",
-    "location": "17489 Greifswald",
+    "id": "bund--8181098579096725929",
+    "title": "Bauingenieur/in oder Architektin/Architekten (w/m/d) - E 11 TV-L",
+    "company": "Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt - Abteilung Tiefbau",
+    "location": "13355 Berlin",
     "country": "Alemania",
     "isBilbaoLocation": false,
     "isRemote": false,
-    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1516971.html#track=feed-jobs",
+    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/editor/Senatsverwaltung-fuer-Mobilitaet-Verkehr-Klimaschutz-und-Umwelt/2026/12/6736294.html#track=feed-jobs",
     "sourceId": "src-bund-rss",
     "sourceName": "service.bund.de (Sector Público Alemán)",
-    "publishedDate": "Fri, 27 Nov 2026",
-    "rawDescription": "Arbeitgeber: Universität Greifswald Ort: 17489 Greifswald Bewerbungsfrist: 15.12.2026 00:00 Veröffentlichungsende: 16.12.2026 00:00",
+    "publishedDate": "Tue, 1 Dec 2026 ",
+    "rawDescription": "Arbeitgeber: Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt - Abteilung Tiefbau Ort: 13355 Berlin Bewerbungsfrist: 15.12.2026 23:59 Veröffentlichungsende: 15.12.2026 23:59",
     "requirements": [
       "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
       "Bewerbung über interamt.de / service.bund.de"
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "klimaschutz",
+      "umwelt",
+      "r"
+    ],
+    "deadline": "15.12.2026 23:59",
+    "salary": "TVöD Bund / TV-L (E13 / E14)"
+  },
+  {
+    "id": "bund-6546800575159798742",
+    "title": "Sachbearbeiter IT-Management Fischerei (m/w/d)",
+    "company": "Landesamt für Umwelt, Landwirtschaft und Geologie",
+    "location": "02699 Königswartha",
+    "country": "Alemania",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/editor/Saechsisches-Landesamt-fuer-Umwelt-Landwirtschaft-und-Geologie/2026/12/6736479.html#track=feed-jobs",
+    "sourceId": "src-bund-rss",
+    "sourceName": "service.bund.de (Sector Público Alemán)",
+    "publishedDate": "Tue, 1 Dec 2026 ",
+    "rawDescription": "Arbeitgeber: Landesamt für Umwelt, Landwirtschaft und Geologie Ort: 02699 Königswartha Bewerbungsfrist: 15.12.2026 00:00 Veröffentlichungsende: 15.12.2026 23:59",
+    "requirements": [
+      "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
+      "Bewerbung über interamt.de / service.bund.de"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -395,55 +315,82 @@
     "salary": "TVöD Bund / TV-L (E13 / E14)"
   },
   {
-    "id": "bund-358108239031429071",
-    "title": "Sachbearbeitung für ministerielle Angelegenheiten des Berliner Landesstraßenrechts (m/w/d), E 11 TV-L",
-    "company": "Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt - Abteilung VI",
-    "location": "12101 Berlin",
+    "id": "bund-4348137400300703067",
+    "title": "Geschäftsstellenleitung (m/w/d) für die Gesundheitsregionplus Landkreis Freyung-Grafenau",
+    "company": "Regierung von Niederbayern",
+    "location": "94065 Waldkirchen",
     "country": "Alemania",
     "isBilbaoLocation": false,
     "isRemote": false,
-    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/editor/Senatsverwaltung-fuer-Mobilitaet-Verkehr-Klimaschutz-und-Umwelt/2026/11/6731562.html#track=feed-jobs",
+    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/12/1517685.html#track=feed-jobs",
     "sourceId": "src-bund-rss",
     "sourceName": "service.bund.de (Sector Público Alemán)",
-    "publishedDate": "Fri, 27 Nov 2026",
-    "rawDescription": "Arbeitgeber: Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt - Abteilung VI Ort: 12101 Berlin Bewerbungsfrist: 18.12.2026 23:59 Veröffentlichungsende: 18.12.2026 23:59",
+    "publishedDate": "Tue, 1 Dec 2026 ",
+    "rawDescription": "Arbeitgeber: Regierung von Niederbayern Ort: 94065 Waldkirchen Bewerbungsfrist: 14.12.2026 00:00 Veröffentlichungsende: 15.12.2026 00:00",
     "requirements": [
       "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
       "Bewerbung über interamt.de / service.bund.de"
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
-      "klimaschutz",
-      "umwelt",
-      "r"
+      "wald"
     ],
-    "deadline": "18.12.2026 23:59",
+    "deadline": "14.12.2026 00:00",
     "salary": "TVöD Bund / TV-L (E13 / E14)"
   },
   {
-    "id": "bund-7845500297860734041",
-    "title": "Bau- oder Umweltingenieur/in / Umwelt- oder Geowissenschaftler/in (m/w/d)",
+    "id": "bund-2722393784977213967",
+    "title": "Sachbearbeitung (w/m/d) für das Referat VI 2",
+    "company": "Hessisches Ministerium für Landwirtschaft und Umwelt, Weinbau, Forsten, Jagd und Heimat",
+    "location": "65189 Wiesbaden",
+    "country": "Alemania",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/12/1517633.html#track=feed-jobs",
+    "sourceId": "src-bund-rss",
+    "sourceName": "service.bund.de (Sector Público Alemán)",
+    "publishedDate": "Tue, 1 Dec 2026 ",
+    "rawDescription": "Arbeitgeber: Hessisches Ministerium für Landwirtschaft und Umwelt, Weinbau, Forsten, Jagd und Heimat Ort: 65189 Wiesbaden Bewerbungsfrist: 27.12.2026 00:00 Veröffentlichungsende: 28.12.2026 00:00",
+    "requirements": [
+      "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
+      "Bewerbung über interamt.de / service.bund.de"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "umwelt",
+      "r"
+    ],
+    "deadline": "27.12.2026 00:00",
+    "salary": "TVöD Bund / TV-L (E13 / E14)"
+  },
+  {
+    "id": "bund-3227522138973607506",
+    "title": "Projektleitung (m/w/d) Bau-/Umweltingenieurwesen Fachrichtung Wasserbau/Tiefbau",
     "company": "Niedersächsischer Landesbetrieb für Wasserwirtschaft, Küsten- und Naturschutz",
-    "location": "31135 Hildesheim",
+    "location": "26919 Brake (Unterweser)",
     "country": "Alemania",
     "isBilbaoLocation": false,
     "isRemote": false,
-    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1516834.html#track=feed-jobs",
+    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/12/1517563.html#track=feed-jobs",
     "sourceId": "src-bund-rss",
     "sourceName": "service.bund.de (Sector Público Alemán)",
-    "publishedDate": "Fri, 27 Nov 2026",
-    "rawDescription": "Arbeitgeber: Niedersächsischer Landesbetrieb für Wasserwirtschaft, Küsten- und Naturschutz Ort: 31135 Hildesheim Bewerbungsfrist: 03.01.2027 00:00 Veröffentlichungsende: 04.01.2027 00:00",
+    "publishedDate": "Tue, 1 Dec 2026 ",
+    "rawDescription": "Arbeitgeber: Niedersächsischer Landesbetrieb für Wasserwirtschaft, Küsten- und Naturschutz Ort: 26919 Brake (Unterweser) Bewerbungsfrist: 03.01.2027 00:00 Veröffentlichungsende: 04.01.2027 00:00",
     "requirements": [
       "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
       "Bewerbung über interamt.de / service.bund.de"
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -454,370 +401,348 @@
     "salary": "TVöD Bund / TV-L (E13 / E14)"
   },
   {
-    "id": "bund--1474226534284216664",
-    "title": "Facharzt/Fachärztin Hygiene und Umweltmedizin im Fachbereich 2 Infektions-, Katastrophenschutz und umweltbezogener Gesundheitsschutz (m/w/d)",
-    "company": "Bezirksamt Tempelhof-Schöneberg von Berlin",
-    "location": "10825 Berlin",
+    "id": "bund-6718647809327121781",
+    "title": "Bürosachbearbeiter/in (w/m/d) in den Büros der Staatssekretärinnen",
+    "company": "Ministerium für Umwelt, Klima, Infrastruktur und Gleichstellung M-V",
+    "location": "19053 Schwerin",
     "country": "Alemania",
     "isBilbaoLocation": false,
     "isRemote": false,
-    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1512629.html#track=feed-jobs",
+    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/12/1517466.html#track=feed-jobs",
     "sourceId": "src-bund-rss",
     "sourceName": "service.bund.de (Sector Público Alemán)",
-    "publishedDate": "Fri, 27 Nov 2026",
-    "rawDescription": "Arbeitgeber: Bezirksamt Tempelhof-Schöneberg von Berlin Ort: 10825 Berlin Bewerbungsfrist: 20.12.2026 00:00 Veröffentlichungsende: 21.12.2026 00:00",
+    "publishedDate": "Tue, 1 Dec 2026 ",
+    "rawDescription": "Arbeitgeber: Ministerium für Umwelt, Klima, Infrastruktur und Gleichstellung M-V Ort: 19053 Schwerin Bewerbungsfrist: 14.12.2026 00:00 Veröffentlichungsende: 15.12.2026 00:00",
     "requirements": [
       "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
       "Bewerbung über interamt.de / service.bund.de"
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "umwelt"
-    ],
-    "deadline": "20.12.2026 00:00",
-    "salary": "TVöD Bund / TV-L (E13 / E14)"
-  },
-  {
-    "id": "bund--537073345236642086",
-    "title": "Mitarbeiter/in (m/w/d) für den Schwerpunkt Beamtenversorgung in Teilzeit 20 Std./Woche",
-    "company": "KVK Kommunale Versorgungskassen Kurhessen-Waldeck",
-    "location": "34117 Kassel",
-    "country": "Alemania",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1516762.html#track=feed-jobs",
-    "sourceId": "src-bund-rss",
-    "sourceName": "service.bund.de (Sector Público Alemán)",
-    "publishedDate": "Fri, 27 Nov 2026",
-    "rawDescription": "Arbeitgeber: KVK Kommunale Versorgungskassen Kurhessen-Waldeck Ort: 34117 Kassel Bewerbungsfrist: 03.01.2027 00:00 Veröffentlichungsende: 04.01.2027 00:00",
-    "requirements": [
-      "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
-      "Bewerbung über interamt.de / service.bund.de"
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "wald"
-    ],
-    "deadline": "03.01.2027 00:00",
-    "salary": "TVöD Bund / TV-L (E13 / E14)"
-  },
-  {
-    "id": "bund-8984754760624904903",
-    "title": "Sachbearbeitung (m/w/d) für den Schwerpunkt Beamtenversorgung in Teilzeit 25 Std./Woche",
-    "company": "KVK Kommunale Versorgungskassen Kurhessen-Waldeck",
-    "location": "34117 Kassel",
-    "country": "Alemania",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1516749.html#track=feed-jobs",
-    "sourceId": "src-bund-rss",
-    "sourceName": "service.bund.de (Sector Público Alemán)",
-    "publishedDate": "Fri, 27 Nov 2026",
-    "rawDescription": "Arbeitgeber: KVK Kommunale Versorgungskassen Kurhessen-Waldeck Ort: 34117 Kassel Bewerbungsfrist: 03.01.2027 00:00 Veröffentlichungsende: 04.01.2027 00:00",
-    "requirements": [
-      "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
-      "Bewerbung über interamt.de / service.bund.de"
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "wald"
-    ],
-    "deadline": "03.01.2027 00:00",
-    "salary": "TVöD Bund / TV-L (E13 / E14)"
-  },
-  {
-    "id": "bund--1552006293650897154",
-    "title": "Sachbereichsleiter*in Umweltplanung, -koordinierung, Immissionsschutz, Umweltinformation",
-    "company": "Landeshauptstadt Kiel",
-    "location": "24103 Kiel",
-    "country": "Alemania",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1516628.html#track=feed-jobs",
-    "sourceId": "src-bund-rss",
-    "sourceName": "service.bund.de (Sector Público Alemán)",
-    "publishedDate": "Fri, 27 Nov 2026",
-    "rawDescription": "Arbeitgeber: Landeshauptstadt Kiel Ort: 24103 Kiel Bewerbungsfrist: 20.12.2026 00:00 Veröffentlichungsende: 21.12.2026 00:00",
-    "requirements": [
-      "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
-      "Bewerbung über interamt.de / service.bund.de"
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "umwelt"
-    ],
-    "deadline": "20.12.2026 00:00",
-    "salary": "TVöD Bund / TV-L (E13 / E14)"
-  },
-  {
-    "id": "bund--2139927220226476133",
-    "title": "Vorhandwerker*in (m/w/d) im Fachbereich Umwelt und Grün (68)",
-    "company": "Stadt Bottrop",
-    "location": "46236 Bottrop",
-    "country": "Alemania",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/stellenmarkt_nrw/2026/11/42b1a709-cb02-4082-884e-152838d6c676.html#track=feed-jobs",
-    "sourceId": "src-bund-rss",
-    "sourceName": "service.bund.de (Sector Público Alemán)",
-    "publishedDate": "Fri, 27 Nov 2026",
-    "rawDescription": "Arbeitgeber: Stadt Bottrop Ort: 46236 Bottrop Bewerbungsfrist: 03.01.2027 00:00 Veröffentlichungsende: 03.01.2027 00:00",
-    "requirements": [
-      "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
-      "Bewerbung über interamt.de / service.bund.de"
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "umwelt"
-    ],
-    "deadline": "03.01.2027 00:00",
-    "salary": "TVöD Bund / TV-L (E13 / E14)"
-  },
-  {
-    "id": "bund-2125264884393893996",
-    "title": "Ingenieurstechnische Sachbearbeitung im Fachbereich Umweltschutz (m/w/d)",
-    "company": "Bezirksamt Tempelhof-Schöneberg von Berlin",
-    "location": "10825 Berlin",
-    "country": "Alemania",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1509627.html#track=feed-jobs",
-    "sourceId": "src-bund-rss",
-    "sourceName": "service.bund.de (Sector Público Alemán)",
-    "publishedDate": "Thu, 26 Nov 2026",
-    "rawDescription": "Arbeitgeber: Bezirksamt Tempelhof-Schöneberg von Berlin Ort: 10825 Berlin Bewerbungsfrist: 20.12.2026 00:00 Veröffentlichungsende: 21.12.2026 00:00",
-    "requirements": [
-      "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
-      "Bewerbung über interamt.de / service.bund.de"
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "umwelt"
-    ],
-    "deadline": "20.12.2026 00:00",
-    "salary": "TVöD Bund / TV-L (E13 / E14)"
-  },
-  {
-    "id": "bund--1976131617046241752",
-    "title": "Sachbearbeiter/in (m/w/d) im Fachbereich Bauen und Umwelt-Sachgebiet Tiefbau",
-    "company": "Verbandsgemeindeverwaltung Oberes Glantal",
-    "location": "66914 Waldmohr",
-    "country": "Alemania",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1516538.html#track=feed-jobs",
-    "sourceId": "src-bund-rss",
-    "sourceName": "service.bund.de (Sector Público Alemán)",
-    "publishedDate": "Thu, 26 Nov 2026",
-    "rawDescription": "Arbeitgeber: Verbandsgemeindeverwaltung Oberes Glantal Ort: 66914 Waldmohr Bewerbungsfrist: 23.12.2026 00:00 Veröffentlichungsende: 24.12.2026 00:00",
-    "requirements": [
-      "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
-      "Bewerbung über interamt.de / service.bund.de"
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "umwelt",
-      "wald"
-    ],
-    "deadline": "23.12.2026 00:00",
-    "salary": "TVöD Bund / TV-L (E13 / E14)"
-  },
-  {
-    "id": "bund--4130769882916998847",
-    "title": "Sachbearbeiter Steueramt (m/w/d)",
-    "company": "Stadtverwaltung Waldheim",
-    "location": "04736 Waldheim",
-    "country": "Alemania",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1516539.html#track=feed-jobs",
-    "sourceId": "src-bund-rss",
-    "sourceName": "service.bund.de (Sector Público Alemán)",
-    "publishedDate": "Thu, 26 Nov 2026",
-    "rawDescription": "Arbeitgeber: Stadtverwaltung Waldheim Ort: 04736 Waldheim Bewerbungsfrist: 03.01.2027 00:00 Veröffentlichungsende: 04.01.2027 00:00",
-    "requirements": [
-      "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
-      "Bewerbung über interamt.de / service.bund.de"
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "wald"
-    ],
-    "deadline": "03.01.2027 00:00",
-    "salary": "TVöD Bund / TV-L (E13 / E14)"
-  },
-  {
-    "id": "bund-4353125313889139523",
-    "title": "Sachbearbeiter:in im Vorzimmer des Beigeordneten für Stadtplanung Bauen und Klimaschutz",
-    "company": "Stadt Königswinter",
-    "location": "53639 Königswinter",
-    "country": "Alemania",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1516515.html#track=feed-jobs",
-    "sourceId": "src-bund-rss",
-    "sourceName": "service.bund.de (Sector Público Alemán)",
-    "publishedDate": "Thu, 26 Nov 2026",
-    "rawDescription": "Arbeitgeber: Stadt Königswinter Ort: 53639 Königswinter Bewerbungsfrist: 03.01.2027 00:00 Veröffentlichungsende: 04.01.2027 00:00",
-    "requirements": [
-      "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
-      "Bewerbung über interamt.de / service.bund.de"
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "klimaschutz"
-    ],
-    "deadline": "03.01.2027 00:00",
-    "salary": "TVöD Bund / TV-L (E13 / E14)"
-  },
-  {
-    "id": "bund--5887446423292108089",
-    "title": "Anlagenmechaniker/in (w/m/d) mit Schwerpunkt Klima- und Lüftungstechnik",
-    "company": "Bundesanstalt für Immobilienaufgaben",
-    "location": "65193 Wiesbaden",
-    "country": "Alemania",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1516478.html#track=feed-jobs",
-    "sourceId": "src-bund-rss",
-    "sourceName": "service.bund.de (Sector Público Alemán)",
-    "publishedDate": "Thu, 26 Nov 2026",
-    "rawDescription": "Arbeitgeber: Bundesanstalt für Immobilienaufgaben Ort: 65193 Wiesbaden Bewerbungsfrist: 10.01.2027 00:00 Veröffentlichungsende: 11.01.2027 00:00",
-    "requirements": [
-      "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
-      "Bewerbung über interamt.de / service.bund.de"
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
       "klima",
+      "umwelt",
       "r"
     ],
-    "deadline": "10.01.2027 00:00",
+    "deadline": "14.12.2026 00:00",
     "salary": "TVöD Bund / TV-L (E13 / E14)"
   },
   {
-    "id": "bund-984636553212785726",
-    "title": "Anlagenmechanikerin / Anlagenmechaniker für Sanitär, Heizung und Klima (m/w/d)",
-    "company": "Bundeswehr-Dienstleistungszentrum Bruchsal",
-    "location": "74865 Neckarzimmern",
+    "id": "bund-8478125845420480845",
+    "title": "Teamassistenz für Office Management und Öffentlichkeitsarbeit",
+    "company": "Umweltbundesamt",
+    "location": "10117 Berlin",
     "country": "Alemania",
     "isBilbaoLocation": false,
     "isRemote": false,
-    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/bundeswehr/2026/11/B7506533B-2026-00005973-B.html#track=feed-jobs",
+    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/12/1517433.html#track=feed-jobs",
     "sourceId": "src-bund-rss",
     "sourceName": "service.bund.de (Sector Público Alemán)",
-    "publishedDate": "Thu, 26 Nov 2026",
-    "rawDescription": "Arbeitgeber: Bundeswehr-Dienstleistungszentrum Bruchsal Ort: 74865 Neckarzimmern Bewerbungsfrist: 22.12.2026 23:59 Veröffentlichungsende: 22.12.2026 23:59",
+    "publishedDate": "Tue, 1 Dec 2026 ",
+    "rawDescription": "Arbeitgeber: Umweltbundesamt Ort: 10117 Berlin Bewerbungsfrist: 08.01.2027 00:00 Veröffentlichungsende: 09.01.2027 00:00",
     "requirements": [
       "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
       "Bewerbung über interamt.de / service.bund.de"
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "umwelt"
+    ],
+    "deadline": "08.01.2027 00:00",
+    "salary": "TVöD Bund / TV-L (E13 / E14)"
+  },
+  {
+    "id": "bund-5216181496667344564",
+    "title": "Bachelor of Science der Fachrichtung Regionalmanagement, Geowissenschaften, Umweltplanung, Verwaltungswissenschaften, Agrarwissenschaften o. vergl.",
+    "company": "Aufsichts- und Dienstleistungsdirektion",
+    "location": "55469 Simmern/Hunsrück",
+    "country": "Alemania",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/12/1517391.html#track=feed-jobs",
+    "sourceId": "src-bund-rss",
+    "sourceName": "service.bund.de (Sector Público Alemán)",
+    "publishedDate": "Tue, 1 Dec 2026 ",
+    "rawDescription": "Arbeitgeber: Aufsichts- und Dienstleistungsdirektion Ort: 55469 Simmern/Hunsrück Bewerbungsfrist: 18.12.2026 00:00 Veröffentlichungsende: 19.12.2026 00:00",
+    "requirements": [
+      "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
+      "Bewerbung über interamt.de / service.bund.de"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "umwelt",
+      "agrar"
+    ],
+    "deadline": "18.12.2026 00:00",
+    "salary": "TVöD Bund / TV-L (E13 / E14)"
+  },
+  {
+    "id": "bund--1324795805992024812",
+    "title": "Haustechniker / Haustechnikerin für Heizung, Sanitär, Klima und Lüftung (m/w/d)",
+    "company": "Hochschule Rhein-Waal",
+    "location": "47533 Kleve",
+    "country": "Alemania",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/stellenmarkt_nrw/2026/12/1480ea79-8472-4d8e-a6c0-6cdfe6bdd782.html#track=feed-jobs",
+    "sourceId": "src-bund-rss",
+    "sourceName": "service.bund.de (Sector Público Alemán)",
+    "publishedDate": "Tue, 1 Dec 2026 ",
+    "rawDescription": "Arbeitgeber: Hochschule Rhein-Waal Ort: 47533 Kleve Bewerbungsfrist: 09.12.2026 00:00 Veröffentlichungsende: 09.12.2026 00:00",
+    "requirements": [
+      "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
+      "Bewerbung über interamt.de / service.bund.de"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
       "klima"
     ],
-    "deadline": "22.12.2026 23:59",
+    "deadline": "09.12.2026 00:00",
     "salary": "TVöD Bund / TV-L (E13 / E14)"
   },
   {
-    "id": "bund-8759718420598038873",
-    "title": "Fachbauleitung Heizung/Lüftung/Sanitär/Klima (m/w/d)",
-    "company": "Stadtverwaltung Mainz",
-    "location": "55116 Mainz",
+    "id": "bund--2487021946272058847",
+    "title": "Mitarbeiter*in Klima-/Lüftungstechnik",
+    "company": "Stadt Essen",
+    "location": "45121 Essen",
     "country": "Alemania",
     "isBilbaoLocation": false,
     "isRemote": false,
-    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1516474.html#track=feed-jobs",
+    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/stellenmarkt_nrw/2026/12/dcbf34f1-0bc3-455b-ae5d-c67df80e5416.html#track=feed-jobs",
     "sourceId": "src-bund-rss",
     "sourceName": "service.bund.de (Sector Público Alemán)",
-    "publishedDate": "Thu, 26 Nov 2026",
-    "rawDescription": "Arbeitgeber: Stadtverwaltung Mainz Ort: 55116 Mainz Bewerbungsfrist: 17.12.2026 00:00 Veröffentlichungsende: 18.12.2026 00:00",
+    "publishedDate": "Tue, 1 Dec 2026 ",
+    "rawDescription": "Arbeitgeber: Stadt Essen Ort: 45121 Essen Bewerbungsfrist: 03.01.2027 00:00 Veröffentlichungsende: 03.01.2027 00:00",
     "requirements": [
       "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
       "Bewerbung über interamt.de / service.bund.de"
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
       "klima"
     ],
-    "deadline": "17.12.2026 00:00",
+    "deadline": "03.01.2027 00:00",
     "salary": "TVöD Bund / TV-L (E13 / E14)"
   },
   {
-    "id": "bund--3930078751684287308",
-    "title": "Leitung Waldschule (w/m/d) - Chransdorf",
-    "company": "Landesbetrieb Forst Brandenburg",
-    "location": "03229 Altdöbern",
+    "id": "bund-89018675881989330",
+    "title": "Bürosachbearbeiter/in (w/m/d) im Büro der Ministerin",
+    "company": "Ministerium für Umwelt, Klima, Infrastruktur und Gleichstellung Mecklenburg-Vorpommern",
+    "location": "19053 Schwerin",
     "country": "Alemania",
     "isBilbaoLocation": false,
     "isRemote": false,
-    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/editor/Landesbetrieb-Forst-Brandenburg/2026/11/6728419.html#track=feed-jobs",
+    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1517349.html#track=feed-jobs",
     "sourceId": "src-bund-rss",
     "sourceName": "service.bund.de (Sector Público Alemán)",
-    "publishedDate": "Thu, 26 Nov 2026",
-    "rawDescription": "Arbeitgeber: Landesbetrieb Forst Brandenburg Ort: 03229 Altdöbern Bewerbungsfrist: 03.01.2027 00:00 Veröffentlichungsende: 03.01.2027 23:59",
+    "publishedDate": "Mon, 30 Nov 2026",
+    "rawDescription": "Arbeitgeber: Ministerium für Umwelt, Klima, Infrastruktur und Gleichstellung Mecklenburg-Vorpommern Ort: 19053 Schwerin Bewerbungsfrist: 14.12.2026 00:00 Veröffentlichungsende: 15.12.2026 00:00",
     "requirements": [
       "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
       "Bewerbung über interamt.de / service.bund.de"
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "klima",
+      "umwelt",
+      "r"
+    ],
+    "deadline": "14.12.2026 00:00",
+    "salary": "TVöD Bund / TV-L (E13 / E14)"
+  },
+  {
+    "id": "bund--2696012357373196359",
+    "title": "Schulsozialarbeiterin / Schulsozialarbeiter (m/w/d) für die Waldschule Förderschule mit Dienstort Hünxe",
+    "company": "Kreis Wesel",
+    "location": "46569 Hünxe",
+    "country": "Alemania",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/interamt/2026/11/1517270.html#track=feed-jobs",
+    "sourceId": "src-bund-rss",
+    "sourceName": "service.bund.de (Sector Público Alemán)",
+    "publishedDate": "Mon, 30 Nov 2026",
+    "rawDescription": "Arbeitgeber: Kreis Wesel Ort: 46569 Hünxe Bewerbungsfrist: 13.12.2026 00:00 Veröffentlichungsende: 14.12.2026 00:00",
+    "requirements": [
+      "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
+      "Bewerbung über interamt.de / service.bund.de"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
       "wald"
     ],
-    "deadline": "03.01.2027 00:00",
+    "deadline": "13.12.2026 00:00",
     "salary": "TVöD Bund / TV-L (E13 / E14)"
+  },
+  {
+    "id": "bund-2456937649576566115",
+    "title": "Anlagenmechanikerin / Anlagenmechaniker Sanitär, Heizung, Klima (m/w/d)",
+    "company": "Bundeswehr-Dienstleistungszentrum Köln",
+    "location": "40629 Düsseldorf",
+    "country": "Alemania",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/bundeswehr/2026/11/B7506326C-2026-00009693-B.html#track=feed-jobs",
+    "sourceId": "src-bund-rss",
+    "sourceName": "service.bund.de (Sector Público Alemán)",
+    "publishedDate": "Mon, 30 Nov 2026",
+    "rawDescription": "Arbeitgeber: Bundeswehr-Dienstleistungszentrum Köln Ort: 40629 Düsseldorf Bewerbungsfrist: 04.01.2027 23:59 Veröffentlichungsende: 04.01.2027 23:59",
+    "requirements": [
+      "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
+      "Bewerbung über interamt.de / service.bund.de"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "klima"
+    ],
+    "deadline": "04.01.2027 23:59",
+    "salary": "TVöD Bund / TV-L (E13 / E14)"
+  },
+  {
+    "id": "bund--5516601004549502923",
+    "title": "Kälte-/Klima-/Lüftungstechniker/in (m/w/d), Marinearsenal Dienstort Rostock",
+    "company": "Marinearsenal",
+    "location": "18119 Rostock",
+    "country": "Alemania",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://www.service.bund.de/IMPORTE/Stellenangebote/bundeswehr/2026/11/B7506754E-2026-00008784-B.html#track=feed-jobs",
+    "sourceId": "src-bund-rss",
+    "sourceName": "service.bund.de (Sector Público Alemán)",
+    "publishedDate": "Mon, 30 Nov 2026",
+    "rawDescription": "Arbeitgeber: Marinearsenal Ort: 18119 Rostock Bewerbungsfrist: 28.12.2026 23:59 Veröffentlichungsende: 28.12.2026 23:59",
+    "requirements": [
+      "Tarifvertrag des öffentlichen Dienstes (TVöD Bund / TV-L)",
+      "Bewerbung über interamt.de / service.bund.de"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "klima"
+    ],
+    "deadline": "28.12.2026 23:59",
+    "salary": "TVöD Bund / TV-L (E13 / E14)"
+  },
+  {
+    "id": "gh-planetlabs-8433106",
+    "title": "Data Scientist, Product",
+    "company": "Planet Labs PBC",
+    "location": "Graz, Austria",
+    "country": "Alemania / EE.UU. / Remoto",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8433106",
+    "sourceId": "src-planet-greenhouse",
+    "sourceName": "Planet Labs PBC (Greenhouse API)",
+    "publishedDate": "2026-12-01",
+    "rawDescription": "Welcome to Planet. We believe in using space to help life on Earth. Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one. Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles. As we control every component of hardware design, manufacturing, data processing, and software engineering, our office is a truly inspiring mix of experts from a variety of domains. We have a people-centric approach toward culture and community and we strive to iterate in a way that puts our team members first and prepares our company for growth. Join Planet and be a part of our mission to change the way people see the world. Planet is a global company with employees working remotely world wide and joining us from offices in San Francisco, Washington DC, Germany, Austria, Slovenia, and The Netherlands. About the Role: We are looking for a Data Scientist to join our team in developing high-quality, validated markers that extract insights from dense temporal stacks of satellite imagery across agriculture, land management, and climate. The markers you build form the core of our Area Monitoring System (",
+    "requirements": [
+      "CG&C Solution Operations & Delivery"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "climate",
+      "remote\\s+sensing",
+      "geospatial",
+      "earth\\s+observation",
+      "python"
+    ]
+  },
+  {
+    "id": "gh-planetlabs-8431729",
+    "title": "Data Scientist, Product",
+    "company": "Planet Labs PBC",
+    "location": "Haarlem, Netherlands",
+    "country": "Alemania / EE.UU. / Remoto",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8431729",
+    "sourceId": "src-planet-greenhouse",
+    "sourceName": "Planet Labs PBC (Greenhouse API)",
+    "publishedDate": "2026-12-01",
+    "rawDescription": "Welcome to Planet. We believe in using space to help life on Earth. Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one. Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles. As we control every component of hardware design, manufacturing, data processing, and software engineering, our office is a truly inspiring mix of experts from a variety of domains. We have a people-centric approach toward culture and community and we strive to iterate in a way that puts our team members first and prepares our company for growth. Join Planet and be a part of our mission to change the way people see the world. Planet is a global company with employees working remotely world wide and joining us from offices in San Francisco, Washington DC, Germany, Austria, Slovenia, and The Netherlands. About the Role: We are looking for a Data Scientist to join our team in developing high-quality, validated markers that extract insights from dense temporal stacks of satellite imagery across agriculture, land management, and climate. The markers you build form the core of our Area Monitoring System (",
+    "requirements": [
+      "CG&C Solution Operations & Delivery"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "climate",
+      "remote\\s+sensing",
+      "geospatial",
+      "earth\\s+observation",
+      "python"
+    ]
+  },
+  {
+    "id": "gh-planetlabs-8433105",
+    "title": "Data Scientist, Product",
+    "company": "Planet Labs PBC",
+    "location": "Ljubljana, Slovenia",
+    "country": "Alemania / EE.UU. / Remoto",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8433105",
+    "sourceId": "src-planet-greenhouse",
+    "sourceName": "Planet Labs PBC (Greenhouse API)",
+    "publishedDate": "2026-12-01",
+    "rawDescription": "Welcome to Planet. We believe in using space to help life on Earth. Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one. Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles. As we control every component of hardware design, manufacturing, data processing, and software engineering, our office is a truly inspiring mix of experts from a variety of domains. We have a people-centric approach toward culture and community and we strive to iterate in a way that puts our team members first and prepares our company for growth. Join Planet and be a part of our mission to change the way people see the world. Planet is a global company with employees working remotely world wide and joining us from offices in San Francisco, Washington DC, Germany, Austria, Slovenia, and The Netherlands. About the Role: We are looking for a Data Scientist to join our team in developing high-quality, validated markers that extract insights from dense temporal stacks of satellite imagery across agriculture, land management, and climate. The markers you build form the core of our Area Monitoring System (",
+    "requirements": [
+      "CG&C Solution Operations & Delivery"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "climate",
+      "remote\\s+sensing",
+      "geospatial",
+      "earth\\s+observation",
+      "python"
+    ]
   },
   {
     "id": "gh-planetlabs-7907756",
@@ -837,7 +762,7 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -865,12 +790,152 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
       "remote\\s+sensing",
       "geospatial"
+    ]
+  },
+  {
+    "id": "gh-planetlabs-8429117",
+    "title": "Senior Product Manager, Civil Government Solutions",
+    "company": "Planet Labs PBC",
+    "location": "Haarlem, Netherlands",
+    "country": "Alemania / EE.UU. / Remoto",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429117",
+    "sourceId": "src-planet-greenhouse",
+    "sourceName": "Planet Labs PBC (Greenhouse API)",
+    "publishedDate": "2026-12-01",
+    "rawDescription": "Welcome to Planet. We believe in using space to help life on Earth. Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one. Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles. As we control every component of hardware design, manufacturing, data processing, and software engineering, our office is a truly inspiring mix of experts from a variety of domains. We have a people-centric approach toward culture and community and we strive to iterate in a way that puts our team members first and prepares our company for growth. Join Planet and be a part of our mission to change the way people see the world. Planet is a global company with employees working remotely world wide and joining us from offices in San Francisco, Washington DC, Germany, Austria, Slovenia, and The Netherlands. About the Role: Governments use satellite data to make decisions that matter: checking farm subsidies, tracking land use, protecting forests and responding to disasters. Planet collects the world's most frequent imagery of the Earth, but what our civil government customers need are answers, not pixels",
+    "requirements": [
+      "Emerging Solutions (CG&C)"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "land\\s+use",
+      "forest",
+      "geospatial",
+      "earth\\s+observation"
+    ]
+  },
+  {
+    "id": "gh-planetlabs-8429118",
+    "title": "Senior Product Manager, Civil Government Solutions",
+    "company": "Planet Labs PBC",
+    "location": "Ljubljana, Slovenia",
+    "country": "Alemania / EE.UU. / Remoto",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429118",
+    "sourceId": "src-planet-greenhouse",
+    "sourceName": "Planet Labs PBC (Greenhouse API)",
+    "publishedDate": "2026-12-01",
+    "rawDescription": "Welcome to Planet. We believe in using space to help life on Earth. Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one. Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles. As we control every component of hardware design, manufacturing, data processing, and software engineering, our office is a truly inspiring mix of experts from a variety of domains. We have a people-centric approach toward culture and community and we strive to iterate in a way that puts our team members first and prepares our company for growth. Join Planet and be a part of our mission to change the way people see the world. Planet is a global company with employees working remotely world wide and joining us from offices in San Francisco, Washington DC, Germany, Austria, Slovenia, and The Netherlands. About the Role: Governments use satellite data to make decisions that matter: checking farm subsidies, tracking land use, protecting forests and responding to disasters. Planet collects the world's most frequent imagery of the Earth, but what our civil government customers need are answers, not pixels",
+    "requirements": [
+      "Emerging Solutions (CG&C)"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "land\\s+use",
+      "forest",
+      "geospatial",
+      "earth\\s+observation"
+    ]
+  },
+  {
+    "id": "gh-planetlabs-8429119",
+    "title": "Senior Product Manager, Civil Government Solutions",
+    "company": "Planet Labs PBC",
+    "location": "Graz, Austria",
+    "country": "Alemania / EE.UU. / Remoto",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429119",
+    "sourceId": "src-planet-greenhouse",
+    "sourceName": "Planet Labs PBC (Greenhouse API)",
+    "publishedDate": "2026-12-01",
+    "rawDescription": "Welcome to Planet. We believe in using space to help life on Earth. Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one. Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles. As we control every component of hardware design, manufacturing, data processing, and software engineering, our office is a truly inspiring mix of experts from a variety of domains. We have a people-centric approach toward culture and community and we strive to iterate in a way that puts our team members first and prepares our company for growth. Join Planet and be a part of our mission to change the way people see the world. Planet is a global company with employees working remotely world wide and joining us from offices in San Francisco, Washington DC, Germany, Austria, Slovenia, and The Netherlands. About the Role: Governments use satellite data to make decisions that matter: checking farm subsidies, tracking land use, protecting forests and responding to disasters. Planet collects the world's most frequent imagery of the Earth, but what our civil government customers need are answers, not pixels",
+    "requirements": [
+      "Emerging Solutions (CG&C)"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "land\\s+use",
+      "forest",
+      "geospatial",
+      "earth\\s+observation"
+    ]
+  },
+  {
+    "id": "gh-planetlabs-8414721",
+    "title": "Senior Product Manager, Civil Government Solutions",
+    "company": "Planet Labs PBC",
+    "location": "Berlin, Germany",
+    "country": "Alemania",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8414721",
+    "sourceId": "src-planet-greenhouse",
+    "sourceName": "Planet Labs PBC (Greenhouse API)",
+    "publishedDate": "2026-12-01",
+    "rawDescription": "Welcome to Planet. We believe in using space to help life on Earth. Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one. Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles. As we control every component of hardware design, manufacturing, data processing, and software engineering, our office is a truly inspiring mix of experts from a variety of domains. We have a people-centric approach toward culture and community and we strive to iterate in a way that puts our team members first and prepares our company for growth. Join Planet and be a part of our mission to change the way people see the world. Planet is a global company with employees working remotely world wide and joining us from offices in San Francisco, Washington DC, Germany, Austria, Slovenia, and The Netherlands. About the Role: Governments use satellite data to make decisions that matter: checking farm subsidies, tracking land use, protecting forests and responding to disasters. Planet collects the world's most frequent imagery of the Earth, but what our civil government customers need are answers, not pixels",
+    "requirements": [
+      "Emerging Solutions (CG&C)"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "land\\s+use",
+      "forest",
+      "geospatial",
+      "earth\\s+observation"
+    ]
+  },
+  {
+    "id": "gh-planetlabs-8429114",
+    "title": "Senior Product Manager, Civil Government Solutions",
+    "company": "Planet Labs PBC",
+    "location": "London, United Kingdom",
+    "country": "Alemania / EE.UU. / Remoto",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429114",
+    "sourceId": "src-planet-greenhouse",
+    "sourceName": "Planet Labs PBC (Greenhouse API)",
+    "publishedDate": "2026-12-01",
+    "rawDescription": "Welcome to Planet. We believe in using space to help life on Earth. Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one. Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles. As we control every component of hardware design, manufacturing, data processing, and software engineering, our office is a truly inspiring mix of experts from a variety of domains. We have a people-centric approach toward culture and community and we strive to iterate in a way that puts our team members first and prepares our company for growth. Join Planet and be a part of our mission to change the way people see the world. Planet is a global company with employees working remotely world wide and joining us from offices in San Francisco, Washington DC, Germany, Austria, Slovenia, and The Netherlands. About the Role: Governments use satellite data to make decisions that matter: checking farm subsidies, tracking land use, protecting forests and responding to disasters. Planet collects the world's most frequent imagery of the Earth, but what our civil government customers need are answers, not pixels",
+    "requirements": [
+      "Emerging Solutions (CG&C)"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "land\\s+use",
+      "forest",
+      "geospatial",
+      "earth\\s+observation"
     ]
   },
   {
@@ -891,33 +956,7 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "earth\\s+observation",
-      "python"
-    ]
-  },
-  {
-    "id": "gh-planetlabs-8337803",
-    "title": "Senior Software Engineer",
-    "company": "Planet Labs PBC",
-    "location": "Ljubljana, Slovenia",
-    "country": "Alemania / EE.UU. / Remoto",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8337803",
-    "sourceId": "src-planet-greenhouse",
-    "sourceName": "Planet Labs PBC (Greenhouse API)",
-    "publishedDate": "2026-11-06",
-    "rawDescription": "Welcome to Planet. We believe in using space to help life on Earth. Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one. Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles. As we control every component of hardware design, manufacturing, data processing, and software engineering, our office is a truly inspiring mix of experts from a variety of domains. We have a people-centric approach toward culture and community and we strive to iterate in a way that puts our team members first and prepares our company for growth. Join Planet and be a part of our mission to change the way people see the world. Planet is a global company with employees working remotely world wide and joining us from offices in San Francisco, Washington DC, Germany, Austria, Slovenia, and The Netherlands. About the Role: Planet is building sovereign deployments of its platform for customers who need to keep control of where their data and services run, and we are looking for a Senior DevOps Engineer to help us deliver and run them. The flagship example is the Copernicus Data Space Ecosystem (CDSE), whi",
-    "requirements": [
-      "CG&C Solution Operations & Delivery"
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -943,7 +982,33 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "earth\\s+observation",
+      "python"
+    ]
+  },
+  {
+    "id": "gh-planetlabs-8337803",
+    "title": "Senior Software Engineer",
+    "company": "Planet Labs PBC",
+    "location": "Ljubljana, Slovenia",
+    "country": "Alemania / EE.UU. / Remoto",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8337803",
+    "sourceId": "src-planet-greenhouse",
+    "sourceName": "Planet Labs PBC (Greenhouse API)",
+    "publishedDate": "2026-11-06",
+    "rawDescription": "Welcome to Planet. We believe in using space to help life on Earth. Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one. Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles. As we control every component of hardware design, manufacturing, data processing, and software engineering, our office is a truly inspiring mix of experts from a variety of domains. We have a people-centric approach toward culture and community and we strive to iterate in a way that puts our team members first and prepares our company for growth. Join Planet and be a part of our mission to change the way people see the world. Planet is a global company with employees working remotely world wide and joining us from offices in San Francisco, Washington DC, Germany, Austria, Slovenia, and The Netherlands. About the Role: Planet is building sovereign deployments of its platform for customers who need to keep control of where their data and services run, and we are looking for a Senior DevOps Engineer to help us deliver and run them. The flagship example is the Copernicus Data Space Ecosystem (CDSE), whi",
+    "requirements": [
+      "CG&C Solution Operations & Delivery"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -969,7 +1034,7 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -996,7 +1061,7 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -1023,33 +1088,7 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "geospatial",
-      "python"
-    ]
-  },
-  {
-    "id": "gh-planetlabs-8233192",
-    "title": "Software Engineer",
-    "company": "Planet Labs PBC",
-    "location": "Haarlem, Netherlands",
-    "country": "Alemania / EE.UU. / Remoto",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8233192",
-    "sourceId": "src-planet-greenhouse",
-    "sourceName": "Planet Labs PBC (Greenhouse API)",
-    "publishedDate": "2026-11-04",
-    "rawDescription": "Welcome to Planet. We believe in using space to help life on Earth. Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one. Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles. As we control every component of hardware design, manufacturing, data processing, and software engineering, our office is a truly inspiring mix of experts from a variety of domains. We have a people-centric approach toward culture and community and we strive to iterate in a way that puts our team members first and prepares our company for growth. Join Planet and be a part of our mission to change the way people see the world. Planet is a global company with employees working remotely world wide and joining us from offices in San Francisco, Washington DC, Germany, Austria, Slovenia, and The Netherlands. About the Role: Planet’s Platform teams build and operate systems that enable customers to access and analyze Planet's daily and high resolution imagery, as well as derived products like Basemaps. We enable customers to browse data catalogs , stream data via tile services , and orchestrate geospatial ",
-    "requirements": [
-      "Data Availability "
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -1075,7 +1114,33 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "geospatial",
+      "python"
+    ]
+  },
+  {
+    "id": "gh-planetlabs-8233192",
+    "title": "Software Engineer",
+    "company": "Planet Labs PBC",
+    "location": "Haarlem, Netherlands",
+    "country": "Alemania / EE.UU. / Remoto",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8233192",
+    "sourceId": "src-planet-greenhouse",
+    "sourceName": "Planet Labs PBC (Greenhouse API)",
+    "publishedDate": "2026-11-04",
+    "rawDescription": "Welcome to Planet. We believe in using space to help life on Earth. Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one. Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles. As we control every component of hardware design, manufacturing, data processing, and software engineering, our office is a truly inspiring mix of experts from a variety of domains. We have a people-centric approach toward culture and community and we strive to iterate in a way that puts our team members first and prepares our company for growth. Join Planet and be a part of our mission to change the way people see the world. Planet is a global company with employees working remotely world wide and joining us from offices in San Francisco, Washington DC, Germany, Austria, Slovenia, and The Netherlands. About the Role: Planet’s Platform teams build and operate systems that enable customers to access and analyze Planet's daily and high resolution imagery, as well as derived products like Basemaps. We enable customers to browse data catalogs , stream data via tile services , and orchestrate geospatial ",
+    "requirements": [
+      "Data Availability "
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -1101,7 +1166,33 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "earth\\s+observation",
+      "python"
+    ]
+  },
+  {
+    "id": "gh-planetlabs-8429918",
+    "title": "Space Systems Engineer, Space Operations",
+    "company": "Planet Labs PBC",
+    "location": "Berlin, Germany",
+    "country": "Alemania",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429918",
+    "sourceId": "src-planet-greenhouse",
+    "sourceName": "Planet Labs PBC (Greenhouse API)",
+    "publishedDate": "2026-12-01",
+    "rawDescription": "Welcome to Planet. We believe in using space to help life on Earth. Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and data company all rolled into one. Customers and users across the globe use Planet's data to develop new technologies, drive revenue, power research, and solve our world’s toughest obstacles. As we control every component of hardware design, manufacturing, data processing, and software engineering, our office is a truly inspiring mix of experts from a variety of domains. We have a people-centric approach toward culture and community and we strive to iterate in a way that puts our team members first and prepares our company for growth. Join Planet and be a part of our mission to change the way people see the world. Planet is a global company with employees working remotely world wide and joining us from offices in San Francisco, Washington DC, Germany, Austria, Slovenia, and The Netherlands. About the Role: The Space Operations team is crucial to Planet's success, responsible for maintaining and optimizing the health and productivity of the world's largest Earth Observation satellite constellation. Our team spans North America and Berlin, relying heavily on automation to scale our operati",
+    "requirements": [
+      "Space Operations"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -1127,7 +1218,7 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -1154,7 +1245,7 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -1182,7 +1273,7 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -1207,7 +1298,7 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -1236,7 +1327,7 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -1262,12 +1353,62 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
       "climate",
       "python"
+    ]
+  },
+  {
+    "id": "gh-constellrgmbh-4957184101",
+    "title": "Program Manager",
+    "company": "ConstellR GmbH",
+    "location": "Munich | Hybrid",
+    "country": "Alemania",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://job-boards.eu.greenhouse.io/constellrgmbh/jobs/4957184101",
+    "sourceId": "src-constellr-greenhouse",
+    "sourceName": "ConstellR GmbH (Greenhouse API)",
+    "publishedDate": "2026-12-01",
+    "rawDescription": "Job description Team & Reporting Line: Program Management Team | Reports to VP Program Management Our Mission At constellr, we use thermal intelligence from space to understand what is happening on Earth – where, when and at scale. Our satellite constellation delivers high-resolution land surface temperature data, giving governments, defence organisations, commercial operators and global institutions the intelligence they need to monitor change, assess risk and make better-informed decisions. From national security and critical infrastructure to agriculture and climate resilience, constellr turns temperature into actionable intelligence for a changing world. Your Role We are looking for an experienced Program Manager to lead the execution of some of constellr’s most strategic government programmes . You will own complex national and European programmes from contract award through successful delivery. Acting as the primary interface between customers, consortium partners and internal engineering teams, you will ensure that contractual commitments, technical developments and commercial objectives remain fully aligned. This role requires someone who thrives in technically complex environments, understands how government customers operate , and can successfully balance schedule, budget, scope, risk and stakeholder expectations while enabling our engineering teams to succeed. Key responsibilities Programme Leadership Own the successful execution of one or more strategic government",
+    "requirements": [
+      "Programme Management"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "climate"
+    ]
+  },
+  {
+    "id": "gh-constellrgmbh-4943390101",
+    "title": "Senior AIT Technician - Optical Payloads",
+    "company": "ConstellR GmbH",
+    "location": "Munich | On-site",
+    "country": "Alemania",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://job-boards.eu.greenhouse.io/constellrgmbh/jobs/4943390101",
+    "sourceId": "src-constellr-greenhouse",
+    "sourceName": "ConstellR GmbH (Greenhouse API)",
+    "publishedDate": "2026-12-01",
+    "rawDescription": "Job description Team & Reporting Line: Satellite Systems team, reporting to the Satellite Systems Lead Our Mission At constellr, we use thermal intelligence from space to understand what is happening on Earth - where, when and at scale. Our satellite constellation delivers high-resolution land surface temperature data, giving governments, defence organisations, commercial operators and global institutions the intelligence they need to monitor change, assess risk and make better-informed decisions. From national security and critical infrastructure to agriculture and climate resilience, constellr turns temperature into actionable intelligence for a changing world. Your Role We are looking for an experienced AIT Technician to lead and execute integration activities for optical payloads. The successful candidate will initially support the integration of an existing payload and will then independently perform AIT activities on future units, contributing to planning, optimisation, and troubleshooting. This role requires the ability to operate effectively in a fast-paced and evolving environment, adapting quickly to changes in planning, technical constraints, and project needs. A high level of autonomy and ownership is expected, with the capability to work independently while coordinating closely with engineering teams and external partners. Key responsibilities Coordinate and maintain constellr’s AIT facility, supporting initial set-up, procurement activities, and the maintenance ",
+    "requirements": [
+      "Mission and Space Segment"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "climate"
     ]
   },
   {
@@ -1288,7 +1429,7 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -1314,32 +1455,7 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "climate"
-    ]
-  },
-  {
-    "id": "gh-constellrgmbh-4957184101",
-    "title": "Space Program Manager",
-    "company": "ConstellR GmbH",
-    "location": "Munich | Hybrid",
-    "country": "Alemania",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://job-boards.eu.greenhouse.io/constellrgmbh/jobs/4957184101",
-    "sourceId": "src-constellr-greenhouse",
-    "sourceName": "ConstellR GmbH (Greenhouse API)",
-    "publishedDate": "2026-11-17",
-    "rawDescription": "Job description Team & Reporting Line: Program Management Team | Reports to VP Program Management Our Mission At constellr, we use thermal intelligence from space to understand what is happening on Earth – where, when and at scale. Our satellite constellation delivers high-resolution land surface temperature data, giving governments, defence organisations, commercial operators and global institutions the intelligence they need to monitor change, assess risk and make better-informed decisions. From national security and critical infrastructure to agriculture and climate resilience, constellr turns temperature into actionable intelligence for a changing world. Your Role We are looking for an experienced Space Program Manager to lead the execution of some of constellr’s most strategic government programmes . You will own complex national and European programmes from contract award through successful delivery. Acting as the primary interface between customers, consortium partners and internal engineering teams, you will ensure that contractual commitments, technical developments and commercial objectives remain fully aligned. This role requires someone who thrives in technically complex environments, understands how government customers operate , and can successfully balance schedule, budget, scope, risk and stakeholder expectations while enabling our engineering teams to succeed. Key responsibilities Programme Leadership Own the successful execution of one or more strategic gove",
-    "requirements": [
-      "Programme Management"
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -1362,7 +1478,7 @@
     "requirements": [],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -1390,7 +1506,7 @@
     "requirements": [],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -1418,7 +1534,7 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -1446,7 +1562,7 @@
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -1456,103 +1572,76 @@
     "salary": "TVöD Bund E13 / E14 (100% o 75% según proyecto)"
   },
   {
-    "id": "arbeitnow-government-affairs-lead-germany-berlinbased-277780",
-    "title": "Government Affairs Lead – Germany (Berlin‑Based)",
-    "company": "Cohere",
-    "location": "Berlin",
+    "id": "arbeitnow-senior-projektingenieur-pipelines-und-kabeltrassen-munchen-42388",
+    "title": "Senior Projektingenieur (m/w/d) Pipelines und Kabeltrassen",
+    "company": "ILF Consulting Engineers Germany GmbH",
+    "location": "München, Bayern, Deutschland",
     "country": "Europa / Remoto",
     "isBilbaoLocation": false,
     "isRemote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/cohere/government-affairs-lead-germany-berlinbased-277780",
+    "url": "https://www.arbeitnow.com/jobs/companies/ilf-consulting-engineers-germany-gmbh/senior-projektingenieur-pipelines-und-kabeltrassen-munchen-42388",
     "sourceId": "src-arbeitnow-scraped",
     "sourceName": "Arbeitnow (Europa & DACH)",
-    "publishedDate": "2026-11-30",
-    "rawDescription": "Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft. We are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us! Why this role? We are building a Government Affairs and Public Policy (GAPP) team that has the drive and experience to engage in and shape a nascent and unique policy environment for enterprise AI. As our new Germany hire you will bring a day‑to‑day presence with the German Government ensuring Cohere’s voice is heard as AI policy, procurement, ",
+    "publishedDate": "2026-12-02",
+    "rawDescription": "Ein Team, in dem man sich wohlfühlt: Wir sind ein mittelständisches Familienunternehmen mit mehr als 500 Mitarbeitenden an 7 Standorten in Deutschland. Als Ingenieurs- und Beratungsdienstleister sind wir weltweit in Projekten tätig, welche die Energiewende vorantreiben, den Schutz der Umwelt fördern und zur Verbesserung unser aller Lebensqualität beitragen. Die Position ist in unserem Bereich Trassierung & Genehmigung angesiedelt, die aktuell etwa 20 Mitarbeitende umfasst. Aufgaben, die motivieren: Führungsstark! Sie verstärken die Führung des rasch wachsenden Bereichs Trassenplanung und Genehmigungen. Dabei dabei sind Sie für die disziplinarische und fachliche Führung sowie die Weiterentwicklung Ihrer Mitarbeitenden zuständig. Expertenwissen gefragt! In leitender Funktion erstellen Sie Konzepte, Machbarkeitsstudien und Trassenplanungen unter Berücksichtigung technischer, wirtschaftlicher und ökologischer Aspekte. Fachkundig und vielseitig kümmern Sie sich um geografische und fachtechnische Fragestellungen im Rahmen der Grob- & Entwurfstrassenplanung. Zudem erarbeiten Sie Baukonzepte und planen die Baustellenlogistik. Souverän und kommunikationsstark treten Sie im Rahmen von Fachge",
     "requirements": [
-      "Government & Public Policy"
+      "ER: Trassierung und Genehmigung"
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
-      "(environmental|climate|policy)\\s+advocacy"
-    ]
-  },
-  {
-    "id": "arbeitnow-elektroniker-tagschicht-im-rechenzentrum-russelsheim-498620",
-    "title": "Elektroniker (m/w/d) (Tagschicht) im Rechenzentrum",
-    "company": "CBRE Global Workplace Solutions / Data Center Solutions",
-    "location": "Rüsselsheim",
-    "country": "Europa / Remoto",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://www.arbeitnow.com/jobs/companies/cbre-global-workplace-solutions-data-center-solutions/elektroniker-tagschicht-im-rechenzentrum-russelsheim-498620",
-    "sourceId": "src-arbeitnow-scraped",
-    "sourceName": "Arbeitnow (Europa & DACH)",
-    "publishedDate": "2026-11-30",
-    "rawDescription": "Über CBRE Data Center Solutions CBRE Data Center Solutions (DCS) ist Teil der CBRE-Gruppe mit über 155.000 Mitarbeiter*innen weltweit und der weltweit führende Dienstleister für vollständig integrierte Immobilien-, Anlagen- und Technologielösungen für Rechenzentrumsbetreiber auf der ganzen Welt. Als dedizierter Geschäftsbereich innerhalb CBRE widmet sich DCS der Lösung komplexer Herausforderungen in jeder Phase des Lebenszyklus von Rechenzentren. Allein in Deutschland stehen unsere mehr als 1.200 Mitarbeiter*innen kompetent und voller Leidenschaft als strategischer Partner zu Seite. Wir bieten unseren Mitarbeiter*innen die besten Voraussetzungen, sich beruflich und persönlich weiterzuentwickeln und im Zuge Ihrer Karriere Ihr volles Potenzial auszuschöpfen. Starten Sie bei uns durch und bringen Ihre Stärken bei uns ein! Verstärken Sie jetzt unser Team als Elektroniker oder Kälte-Klima-Techniker (m/w/d) (Tagschichtdienst) in unserem neuen Rechenzentrum am Standort Rüsselsheim a. M. zum nächstmöglichen Zeitpunkt! IHRE AUFGABEN Durchführung von vorbeugender Wartung und Reparatur der kritischen technischen Anlagen innerhalb unseres Rechenzentrums Sicherstellung der korrekten und effekti",
-    "requirements": [
-      "System and Network Administration"
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "klima",
-      "umwelt"
-    ]
-  },
-  {
-    "id": "arbeitnow-onboarding-specialist-manchester-273626",
-    "title": "Onboarding Specialist",
-    "company": "Street Group",
-    "location": "Manchester",
-    "country": "Europa / Remoto",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/street-group/onboarding-specialist-manchester-273626",
-    "sourceId": "src-arbeitnow-scraped",
-    "sourceName": "Arbeitnow (Europa & DACH)",
-    "publishedDate": "2026-11-30",
-    "rawDescription": "📍Manchester (Hybrid, up to 2 days WFH) | 💰 £30k Street Group is a fast moving B2B SaaS business - grown in Manchester but on a UK wide mission to make moving house as easy as buying a car. We’ve recently raised strategic growth investment, and are scaling fast toward an ambitious growth plan - and we’re looking for a Senior People Partner to ensure we get there. If you join us, you’ll be helping to improve the property industry for everyone by guiding new clients through their onboarding journey with Spectre - our multi award-winning instruction generation tool. You’ll be the friendly, knowledgeable face that gets customers set up, excited, and confident with our products. If you love autonomy, are naturally curious, and want to have a genuine impact within a rapidly growing company, we think you’d fit right in! A bit about you… You’ll have some proven customer-facing experience - whether that’s within estate agency, customer onboarding or another customer-focused role You’re a clear, confident communicator, both written and verbal You’re organised and process-oriented. You’ll be managing a pipeline of onboards simultaneously, so staying on top of things is essential You have a gen",
-    "requirements": [
-      "Commercial"
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "climate",
-      "ecolog",
-      "sustainability",
+      "umwelt",
+      "nachhaltig",
       "r"
     ]
   },
   {
-    "id": "arbeitnow-responsable-qualite-hygiene-securite-environnement-ingre-402007",
-    "title": "Responsable Qualité, Hygiène, Sécurité, Environnement",
-    "company": "COERYS",
-    "location": "Ingré",
+    "id": "arbeitnow-projektingenieur-altlasten-und-bodenschutz-leipzig-205922",
+    "title": "Projektingenieur (m/w/d) Altlasten und Bodenschutz",
+    "company": "Hubert Beyer Umwelt Consult GmbH",
+    "location": "Leipzig",
     "country": "Europa / Remoto",
     "isBilbaoLocation": false,
     "isRemote": false,
-    "url": "https://www.arbeitnow.fr/jobs/companies/coerys/responsable-qualite-hygiene-securite-environnement-ingre-402007",
+    "url": "https://www.arbeitnow.com/jobs/companies/hubert-beyer-umwelt-consult-gmbh/projektingenieur-altlasten-und-bodenschutz-leipzig-205922",
     "sourceId": "src-arbeitnow-scraped",
     "sourceName": "Arbeitnow (Europa & DACH)",
-    "publishedDate": "2026-11-30",
-    "rawDescription": "Le Groupe COERYS , composé de 9 sociétés spécialisées dans la distribution de produits frais (fruits et légumes, produits de la mer), s’engage au quotidien à garantir une qualité de service irréprochable auprès de ses clients professionnels de la Restauration Hors Domicile (RHD) et de la Grande et Moyenne Surface (GMS) . Dans le cadre de notre développement, nous recherchons notre futur(e) Responsable Qualité, Hygiène, Sécurité, Environnement afin de piloter et déployer notre politique QHSE au sein de nos différents sites. Rattaché(e) à la Direction, vous serez un véritable acteur de l’amélioration continue et accompagnerez les équipes dans la maîtrise des risques, le respect des exigences réglementaires et l’évolution de nos pratiques. Vos missions principales Qualité et sécurité alimentaire : Définir, déployer et faire évoluer la politique qualité du Groupe en lien avec les enjeux métiers. Piloter le système de management de la qualité et assurer le suivi des procédures et bonnes pratiques. Garantir l’application du Plan de Maîtrise Sanitaire (PMS) et des exigences réglementaires liées à l’activité agroalimentaire. Superviser le traitement des non-conformités, réclamations client",
+    "publishedDate": "2026-12-02",
+    "rawDescription": "Wie ist eine frühere Industriefläche belastet, und welche Maßnahmen sind für ihre weitere Nutzung erforderlich? Mit diesen Fragen beschäftigen Sie sich bei der Hubert Beyer Umwelt Consult GmbH. Sie bearbeiten Projekte im Raum Leipzig von der historischen Erkundung bis zur Sanierungsuntersuchung. Dabei verbinden Sie die Arbeit im Gelände mit der fachlichen Bewertung im Büro. Ihre Aufgaben Sie werten Unterlagen zur früheren Nutzung eines Standorts aus und planen die technischen Untersuchungen. Sie organisieren und begleiten Feldarbeiten zur Entnahme von Boden-, Bodenluft-, Grundwasser- und Bausubstanzproben. Sie dokumentieren die Geländearbeiten in Schichtenverzeichnissen, Bohrprofilen und Probenahmeprotokollen. Sie legen die chemischen Untersuchungsprogramme fest, werten die Laborergebnisse aus und beurteilen die Belastungssituation. Sie erstellen Gutachten und stimmen das weitere Vorgehen mit Auftraggebern, Behörden und beteiligten Fachfirmen ab. Ihr Profil Abgeschlossenes Studium der Ingenieur-, Geo- oder Umweltwissenschaften oder eine vergleichbare Qualifikation Mindestens drei Jahre Berufserfahrung in der Altlastenerkundung, im Bodenschutz oder einem vergleichbaren Tätigkeitsfel",
     "requirements": [
-      "Quality Management"
+      "Power Engineering and Environmental Engineering"
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "boden",
+      "bodenschutz",
+      "umwelt"
+    ]
+  },
+  {
+    "id": "arbeitnow-responsable-maintenance-h-f-industrie-agroalimentaire-le-controis-en-sologne-105938",
+    "title": "Responsable Maintenance H/F – Industrie agroalimentaire",
+    "company": "E-Consullting RH",
+    "location": "Le Controis-en-sologne, Centre-Val de Loire, France",
+    "country": "Europa / Remoto",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://www.arbeitnow.fr/jobs/companies/e-consullting-rh/responsable-maintenance-h-f-industrie-agroalimentaire-le-controis-en-sologne-105938",
+    "sourceId": "src-arbeitnow-scraped",
+    "sourceName": "Arbeitnow (Europa & DACH)",
+    "publishedDate": "2026-12-02",
+    "rawDescription": "E-Consulting RH Partners, cabinet de conseil RH 360° spécialisé dans le recrutement, la formation et l'accompagnement des transformations organisationnelles, recherche pour son client : Un(e) Responsable Maintenance H/F – CDI – Le Controis-en-Sologne (41) Notre client est un acteur de l'industrie agroalimentaire. Il appartient à un groupe implanté en France et en Espagne et fabrique des produits frais sur son site de production du Loir-et-Cher, qui compte environ 200 collaborateurs. Une nouvelle direction d'usine vient d'arriver : il recherche la personne qui prendra la tête de son service maintenance et le structurera durablement. Vous êtes rattaché(e) au Directeur d'usine et vous encadrez une équipe de 10 personnes : votre adjoint, un ingénieur méthodes, des techniciens de maintenance et des techniciens bâtiment. Vos missions : Piloter la maintenance et la performance industrielle Définir et déployer le plan de maintenance préventive et prédictive. Organiser et prioriser les interventions en lien avec la production. Suivre les indicateurs (disponibilité, temps d'arrêt, réalisation du préventif, coûts) et piloter les plans d'actions. Garantir la traçabilité des interventions et la",
+    "requirements": [],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
@@ -1560,130 +1649,181 @@
     ]
   },
   {
-    "id": "arbeitnow-ml-hydrologist-flood-forecasting-zurich-328059",
-    "title": "ML Hydrologist, Flood Forecasting",
-    "company": "Riverkin",
-    "location": "Zürich",
+    "id": "arbeitnow-business-developer-france-clermont-ferrand-132476",
+    "title": "Business Developer – France",
+    "company": "DIGITANIMAL S.L.",
+    "location": "Clermont-Ferrand",
     "country": "Europa / Remoto",
     "isBilbaoLocation": false,
     "isRemote": false,
-    "url": "https://www.arbeitnow.ch/jobs/companies/riverkin/ml-hydrologist-flood-forecasting-zurich-328059",
+    "url": "https://www.arbeitnow.fr/jobs/companies/digitanimal-sl/business-developer-france-clermont-ferrand-132476",
     "sourceId": "src-arbeitnow-scraped",
     "sourceName": "Arbeitnow (Europa & DACH)",
-    "publishedDate": "2026-11-30",
-    "rawDescription": "About the Role Global ML flood models now outperform traditional approaches on large rivers, but they still break down in the small, fast catchments where flash floods happen. Riverkin, a VC-backed ETH Zürich Spin-off, is closing that gap. We start from hydrological models trained across thousands of catchments worldwide and make them accurate locally, using a sensor network we deploy ourselves in exactly the places public datasets don't reach. We are looking for an ML hydrologist to own that work. You will report to the CTO and work directly with our other hydrologist, who covers rainfall radar and short-term nowcasting. Why this is interesting Data nobody else has: Our own field-deployed sensors give you live streamflow observations in small, previously ungauged catchments. An open problem: Whether large-sample models can be made reliable at flash-flood scale is unsolved, and you would be working on it with real data and real users. Built to protect lives and critical infrastructure: Your models will power early flood warning systems safeguarding hydropower plants and giving first responders more time to protect communities Publishing and open source: We encourage publishing resu",
-    "requirements": [
-      "Data Scientist"
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "hydrolog",
-      "python"
-    ]
-  },
-  {
-    "id": "arbeitnow-technischer-verkaufsberater-im-aussendienst-klima-und-kuhltechnik-munchenbuchsee-470871",
-    "title": "Technischer Verkaufsberater im Aussendienst Klima- und Kühltechnik",
-    "company": "ProPers Vermittlungen AG",
-    "location": "Münchenbuchsee",
-    "country": "Europa / Remoto",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://www.arbeitnow.ch/jobs/companies/propers-vermittlungen-ag/technischer-verkaufsberater-im-aussendienst-klima-und-kuhltechnik-munchenbuchsee-470871",
-    "sourceId": "src-arbeitnow-scraped",
-    "sourceName": "Arbeitnow (Europa & DACH)",
-    "publishedDate": "2026-11-30",
-    "rawDescription": "ZWEI MÄRKTE. EIN AUSSENDIENST. VIEL POTENZIAL. Die KTZ Kältetechnik AG in Lätti bei Bern ist seit über 70 Jahren ein etabliertes Unternehmen in der gewerblichen und industriellen Kälte- und Klimatechnik. Neben der Planung und Realisierung kundenspezifischer Anlagen bietet KTZ ein breites Sortiment professioneller Kühl- und Tiefkühlgeräte für unterschiedlichste Einsatzbereiche (mehr unter www.ktz.ch). Für den gezielten Ausbau der Marktpräsenz suchen wir per sofort oder nach Vereinbarung eine engagierte, verkaufsstarke Persönlichkeit mit technischem Verständnis, Eigeninitiative und Freude am direkten Kundenkontakt als Technischer Verkaufsberater im Aussendienst (100%) Klima- und Kühltechnik Ihre Aufgabe Sie sind die Visitenkarte von KTZ im Markt und gewinnen durch Ihre hohe Präsenz bei Kunden neue Aufträge in zwei Geschäftsfeldern. Klimaanlagen für Privatkunden und Industrie: Sie gewinnen aktiv neue Kunden im privaten, gewerblichen und industriellen Bereich, beraten diese vor Ort und klären ihre individuellen Bedürfnisse ab. Sie entwickeln passende Klimalösungen, erstellen Angebote, führen Verkaufsverhandlungen und bringen Aufträge erfolgreich zum Abschluss. Anschliessend übernehmen ",
-    "requirements": [
-      "Sales Engineer"
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "klima"
-    ]
-  },
-  {
-    "id": "arbeitnow-spezialist-in-ehs-80-100-kloten-82343",
-    "title": "Spezialist-/in EHS 80 – 100 %",
-    "company": "two.jobs",
-    "location": "Kloten",
-    "country": "Europa / Remoto",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://www.arbeitnow.ch/jobs/companies/twojobs/spezialist-in-ehs-80-100-kloten-82343",
-    "sourceId": "src-arbeitnow-scraped",
-    "sourceName": "Arbeitnow (Europa & DACH)",
-    "publishedDate": "2026-11-30",
-    "rawDescription": "Im Auftrag unseres Kunden GYSO AG suchen wir eine/n Spezialist-/in EHS 80 – 100 % Per sofort oder nach Vereinbarung suchen wir eine/n motivierte/n Spezialist/in EHS (80 – 100%) in Kloten. Wir sind ein lebhafter, gut fundierter Handelsbetrieb mit qualitativ hochstehenden Produkten im Bereich Kleb- und Dichtungstechnik für das Bau- und Automotive-Gewerbe mit Hauptsitz in Kloten. Zur Erweiterung unseres EHS-Teams suchen wir per sofort oder nach Vereinbarung eine/n EHS-Spezialist/in, welche/r sich mit Leidenschaft, Begeisterung und Sorgfalt den Aufgaben widmet. Sie bringen mit… Abgeschlossene technische Berufsausbildung oder Weiterbildung/Studium als Umweltmanager HF Sicherheitsfachperson EKAS oder eidg. dipl. Spezialist in Arbeitssicherheit und Gesundheitsschutz (ASGS) oder Ähnliches. Erfahrung mit EHS-Branchenlösungen Ausbildung zum Gefahrgutbeauftragten ADR/RID (von Vorteil) gute Deutsch- und Englischkenntnisse in Wort und Schrift (Französisch von Vorteil) gute Anwenderkenntnisse von MS Office Bereitschaft zur Weiterentwicklung innerhalb des Arbeitsbereiches Erfahrung in der Erstellung von Sicherheitsdatenblättern und CLP-Kennzeichnung von Produkten Ihre Aufgaben Unterhalt, Pflege u",
-    "requirements": [
-      "Engineering"
-    ],
-    "responsibilities": [],
-    "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
-    "isVerified": true,
-    "verificationStatus": "Vigente y Verificada",
-    "matchedKeywords": [
-      "umwelt",
-      "r"
-    ]
-  },
-  {
-    "id": "arbeitnow-international-business-developer-emmen-216007",
-    "title": "International Business Developer",
-    "company": "AV Werving & Selectie",
-    "location": "Emmen",
-    "country": "Europa / Remoto",
-    "isBilbaoLocation": false,
-    "isRemote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/av-werving-selectie/international-business-developer-emmen-216007",
-    "sourceId": "src-arbeitnow-scraped",
-    "sourceName": "Arbeitnow (Europa & DACH)",
-    "publishedDate": "2026-11-30",
-    "rawDescription": "Krijg jij energie van het openen van nieuwe markten en het opbouwen van internationale klantrelaties? Wil je zelf onderzoeken waar de kansen liggen, potentiële partners bezoeken en van een eerste contact een duurzame samenwerking maken? Büter, al meer dan 60 jaar specialist in hydraulische technologie voor o.m. de agrarische en luchtvaartsector, zoekt een International Business Developer om een impuls te geven aan internationale groei van de cilinderdivisie. Maak het verschil als International Business Developer BÜTER heeft een sterke technische basis en langdurige klantrelaties, vooral in de Benelux en de Duitstalige regio. Jij gaat nieuwe markten ontsluiten. Frankrijk, Italië en Spanje vormen het vertrekpunt; met jouw onderzoek en praktijkervaring onderbouw je welke landen en sectoren daadwerkelijk de beste kansen bieden. Je bouwt markttoegang op via agenten, distributeurs en rechtstreeks contact met potentiële afnemers. Je combineert marktontwikkeling met concrete acquisitie en werkt toe naar terugkerende omzet uit seriematig geproduceerde cilinders. Daarbij benut je de kennis van het bestaande salesteam en de sales engineers. Je rapporteert aan de Commercieel Directeur en werkt",
+    "publishedDate": "2026-12-02",
+    "rawDescription": "Vous souhaitez rejoindre une équipe qui révolutionne le secteur de l’élevage grâce à des solutions numériques concrètes ? Chez digitanimal , nous accordons une grande importance à l’attraction et à la fidélisation des talents. Nous souhaitons accueillir des personnes désireuses d’évoluer, d’apprendre et de construire leur avenir professionnel avec nous. Nous recherchons actuellement un(e) Business Developer pour la région de Clermont-Ferrand (France) , chargé(e) de développer l’activité commerciale de Digitanimal sur ce territoire, en identifiant de nouvelles opportunités commerciales, en prospectant de nouveaux clients et en établissant des relations avec les professionnels et les entreprises du secteur de l’élevage. Nous recherchons une personne ayant une forte orientation commerciale, une bonne connaissance du secteur de l’élevage et la capacité de travailler de manière autonome sur le terrain, appréciant le contact direct avec les clients et la création de nouvelles opportunités commerciales. Quelles seront vos missions ? Développement commercial et prospection · Identifier de nouvelles opportunités commerciales, mener des actions de prospection et repérer des clients potentiel",
     "requirements": [
       "Business Development"
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
-      "agrar"
+      "agro"
     ]
   },
   {
-    "id": "arbeitnow-security-engineer-amersfoort-132518",
-    "title": "Security Engineer",
-    "company": "ITQ",
-    "location": "Amersfoort, Utrecht, Netherlands",
+    "id": "arbeitnow-leitung-qualitat-umwelt-und-sicherheit-80-100-region-ostschweiz-winterthur-91946",
+    "title": "Leitung Qualität, Umwelt und Sicherheit (m/w/d) | 80–100% | Region Ostschweiz",
+    "company": "CONCAPE",
+    "location": "Winterthur",
     "country": "Europa / Remoto",
     "isBilbaoLocation": false,
     "isRemote": false,
-    "url": "https://www.arbeitnow.nl/jobs/companies/itq/security-engineer-amersfoort-132518",
+    "url": "https://www.arbeitnow.ch/jobs/companies/concape/leitung-qualitat-umwelt-und-sicherheit-80-100-region-ostschweiz-winterthur-91946",
     "sourceId": "src-arbeitnow-scraped",
     "sourceName": "Arbeitnow (Europa & DACH)",
-    "publishedDate": "2026-11-30",
-    "rawDescription": "Bouw mee aan de securitydienstverlening van ITQ Bij ITQ gebruik je securityoplossingen niet alleen, je helpt ze ook verder te ontwikkelen. Je vertaalt risico’s, klantvragen en technische ontwikkelingen naar oplossingen die schaalbaar, beheersbaar en herbruikbaar zijn. Ons securityportfolio is volop in beweging. Samen met de Product Owner, architecten en engineers werk je aan nieuwe producten, integraties, standaarden en automatisering. Vanuit de praktijk zie je waar kansen liggen en help je deze technisch te realiseren. Je blijft dicht bij de techniek. Je onderzoekt dreigingen en incidenten, analyseert logdata en gebruikt deze inzichten om structurele verbeteringen door te voeren. Niet alleen oplossen wat vandaag misgaat, maar bouwen aan wat morgen beter moet. De functie Als Security Engineer bouw je mee aan de securityoplossingen en diensten van ITQ. Je onderzoekt welke verbeteringen nodig zijn en helpt bij het ontwerpen, implementeren en standaardiseren daarvan. Je werkt met technologie van onder andere Microsoft, Trend Micro en Omnissa Carbon Black. Daarbij kijk je verder dan afzonderlijke producten. Juist de samenhang tussen endpoints, workloads, identiteiten, infrastructuur en",
+    "publishedDate": "2026-12-02",
+    "rawDescription": "Qualität, Umwelt und Arbeitssicherheit liegen bei dir in einer Hand. Du hältst das Managementsystem eines grossen Schweizer Familienunternehmens auf Kurs, bist bei den Teams im Betrieb genauso präsent wie in der Geschäftsleitung und sorgst dafür, dass die Regeln im Alltag funktionieren. Das zeichnet die Stelle aus Eine Hand für Qualität, Umwelt und Sicherheit, mit direktem Draht zur Geschäftsleitung Jahresarbeitszeit und Arbeit auch ortsunabhängig möglich Deine Aufgaben Du führst das integrierte Managementsystem nach ISO 9001, 14001 und 45001 und entwickelst es weiter. Du planst die internen und externen Audits, koordinierst sie und sorgst dafür, dass aus den Befunden Verbesserungen werden. Du berätst Führungskräfte zu Arbeitssicherheit, Prävention und Gesundheitsschutz und stärkst die Sicherheitskultur in den Teams. Du legst Kennzahlen für Umwelt und Nachhaltigkeit fest und bringst die Themen in die Geschäftsleitung. Mit der Prozessverbesserung machst du Abläufe einfacher und sicherer. Dein Profil Weiterbildung in Qualitäts-, Sicherheits- oder Umweltmanagement oder ein vergleichbarer Weg Mehrjährige Praxis mit ISO 9001, 14001 und 45001, am besten in einem integrierten System Erfah",
     "requirements": [
-      "NL - ITQ MSP"
+      "Quality Management"
     ],
     "responsibilities": [],
     "status": "Nueva",
-    "extractedAt": "2026-11-30 21:24",
+    "extractedAt": "2026-12-02 05:45",
     "isVerified": true,
     "verificationStatus": "Vigente y Verificada",
     "matchedKeywords": [
-      "carbon"
+      "umwelt",
+      "nachhaltig"
+    ]
+  },
+  {
+    "id": "arbeitnow-functional-safety-engineer-hydrogen-energy-systems-nyon-142847",
+    "title": "Functional Safety Engineer - Hydrogen & Energy Systems",
+    "company": "Eh Energy",
+    "location": "Nyon",
+    "country": "Europa / Remoto",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/functional-safety-engineer-hydrogen-energy-systems-nyon-142847",
+    "sourceId": "src-arbeitnow-scraped",
+    "sourceName": "Arbeitnow (Europa & DACH)",
+    "publishedDate": "2026-12-02",
+    "rawDescription": "About EH Energy Engineering EH Energy is developing cutting-edge fuel cell technology for heavy duty mobility and large-scale stationary power applications. Our uniquely redesigned product is a significantly more compact fuel cell with high power density and lower costs of production. Faced with the challenges of climate change and the transition to a decentralised energy system, EH Energy seeks to provide high performance and cost-effective fuel cell solutions to our clients and partners. To help achieve our vision of a decarbonised future we are seeking a Functional Safety Engineer to embed safety into our fuel cell systems, leading hazard analysis and safety engineering across hardware, software and controls to ensure our products are safe, compliant and certifiable. This role requires full-time, on-site presence at our Nyon, Switzerland office. We're not able to offer remote or hybrid arrangements, so candidates should be prepared to relocate. Key Responsibilities: • Own the functional safety lifecycle for fuel cell systems from concept to release • Lead hazard and risk analyses (HARA, HAZOP, FMEA/FMEDA, FTA) and define safety goals • Derive safety requirements and concepts and",
+    "requirements": [
+      "Development"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "climate"
+    ]
+  },
+  {
+    "id": "arbeitnow-functional-safety-engineer-fuel-cell-systems-nyon-47505",
+    "title": "Functional Safety Engineer - Fuel Cell Systems",
+    "company": "Eh Energy",
+    "location": "Nyon",
+    "country": "Europa / Remoto",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/functional-safety-engineer-fuel-cell-systems-nyon-47505",
+    "sourceId": "src-arbeitnow-scraped",
+    "sourceName": "Arbeitnow (Europa & DACH)",
+    "publishedDate": "2026-12-02",
+    "rawDescription": "About EH Energy Engineering EH Energy is developing cutting-edge fuel cell technology for heavy duty mobility and large-scale stationary power applications. Our uniquely redesigned product is a significantly more compact fuel cell with high power density and lower costs of production. Faced with the challenges of climate change and the transition to a decentralised energy system, EHG seeks to provide high performance and cost-effective fuel cell solutions to our clients and partners. To help achieve our vision of a decarbonised future we are seeking a Functional Safety Engineer to embed safety into our fuel cell systems, leading hazard analysis and safety engineering across hardware, software and controls to ensure our products are safe, compliant and certifiable. This role requires full-time, on-site presence at our Nyon, Switzerland office. We're not able to offer remote or hybrid arrangements, so candidates should be prepared to relocate. Key Responsibilities: • Own the functional safety lifecycle for fuel cell systems from concept to release • Lead hazard and risk analyses (HARA, HAZOP, FMEA/FMEDA, FTA) and define safety goals • Derive safety requirements and concepts and alloc",
+    "requirements": [
+      "Development"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "climate"
+    ]
+  },
+  {
+    "id": "arbeitnow-technischer-kundenberater-80-100-baden-300387",
+    "title": "Technischer Kundenberater (80%-100%) (m/w/d)",
+    "company": "Oxoia AG",
+    "location": "Baden",
+    "country": "Europa / Remoto",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://www.arbeitnow.ch/jobs/companies/oxoia-ag/technischer-kundenberater-80-100-baden-300387",
+    "sourceId": "src-arbeitnow-scraped",
+    "sourceName": "Arbeitnow (Europa & DACH)",
+    "publishedDate": "2026-12-02",
+    "rawDescription": "Wir sind Oxoia Bis zu 40 % der CO2-Emissionen entstehen durch ineffizient betriebene Gebäude. Oxoia bietet eine KI-gestützte Energieoptimierungslösung , die den Energieverbrauch von Immobilien manuell oder automatisch reduziert . Mit unserer Technologie senken wir bei unseren Kunden die Betriebskosten um bis zu 35 % und in der Regel refinanziert sich unsere Lösung innerhalb eines Jahres. Zu unseren Kunden zählen SBB, Mobimo, Swiss Prime Site Solutions, mehrere Schweizer Gemeinden und private Immobilienbesitzer . Wir optimieren bereits über 100 Immobilien , und viele unserer Kunden möchten unsere Technologie nach der Pilotphase strategisch ausrollen. Jetzt suchen wir DICH , um unser Wachstum in der Schweiz zu beschleunigen und unsere Kundenbeziehungen weiter zu stärken! Aufgaben Deine Aufgaben als Technische:r Kundenberater:in Kundenbetreuung: Du begleitest und betreust unsere Kunden auf dem Weg zu höherer Energieeffizienz. Vertriebsunterstützung: Du unterstützt den Vertrieb bei Angeboten aus technischer Sicht und beim Ausbau bestehender Kunden. Installation: Du führst Begehungen vor Ort durch und installierst die Oxoia-Lösung (nach Schulung). Einsparungen erkennen: Du analysierst m",
+    "requirements": [
+      "Customer Service"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "klimaschutz",
+      "nachhaltig",
+      "r"
+    ]
+  },
+  {
+    "id": "arbeitnow-projektleiterin-tiefbau-strassenbau-leitungsbau-siedlungsentwasserung-lucerne-332051",
+    "title": "Projektleiter:in Tiefbau / Strassenbau, Leitungsbau, Siedlungsentwässerung",
+    "company": "Uniwork AG",
+    "location": "Lucerne",
+    "country": "Europa / Remoto",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://www.arbeitnow.ch/jobs/companies/uniwork-ag/projektleiterin-tiefbau-strassenbau-leitungsbau-siedlungsentwasserung-lucerne-332051",
+    "sourceId": "src-arbeitnow-scraped",
+    "sourceName": "Arbeitnow (Europa & DACH)",
+    "publishedDate": "2026-12-02",
+    "rawDescription": "Was Sie planen, liegt später jahrzehntelang unter und auf den Strassen der Region Luzern. Unser Mandant ist ein multidisziplinäres Ingenieurunternehmen, das seit Jahrzehnten Infrastrukturanlagen in den Bereichen Energie, Verkehr und Umwelt plant und realisiert. Für den Standort Luzern suchen wir eine Projektleiterin oder einen Projektleiter Tiefbau, die oder der Projekte von der ersten Idee bis zur Abnahme in der Hand behalten will. Aufgaben Sie steigen nicht am ersten Tag mit voller Projektlast ein. Nach einer Einarbeitung übernehmen Sie die Leitung eigener Projekte im Strassen- und Leitungsbau sowie in der Siedlungsentwässerung. Sie begleiten Ihre Projekte durch alle Phasen: Machbarkeitsstudie, Projektierung, Realisierung. Sie sind die Ansprechperson der Bauherrschaft, beraten sie und vertreten ihre Interessen im Projekt. Sie verantworten Kosten, Termine und Qualität. Sie arbeiten mit Fachspezialisten, Projektpartnern und Behörden zusammen und führen deren Beiträge zu einer tragfähigen Lösung zusammen. Das bringen Sie mit Abschluss als Bauingenieur:in FH/ETH oder als Techniker:in HF Berufserfahrung im Tiefbau Freude daran, Kunden zu beraten und Dinge verständlich zu erklären Lust",
+    "requirements": [
+      "Project Management"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "umwelt"
+    ]
+  },
+  {
+    "id": "arbeitnow-projektleiterin-wasserbau-lucerne-306837",
+    "title": "Projektleiter:in Wasserbau",
+    "company": "Uniwork AG",
+    "location": "Lucerne",
+    "country": "Europa / Remoto",
+    "isBilbaoLocation": false,
+    "isRemote": false,
+    "url": "https://www.arbeitnow.ch/jobs/companies/uniwork-ag/projektleiterin-wasserbau-lucerne-306837",
+    "sourceId": "src-arbeitnow-scraped",
+    "sourceName": "Arbeitnow (Europa & DACH)",
+    "publishedDate": "2026-12-02",
+    "rawDescription": "Projektleiter:in Wasserbau, 70–100 % | Hochwasserschutz und Revitalisierung | Luzern Einleitung Ein Gewässer soll Siedlungen vor Hochwasser schützen und gleichzeitig wieder Lebensraum werden. Zwischen diesen beiden Ansprüchen liegt Ihre Arbeit. Unser Mandant ist ein multidisziplinäres Ingenieurunternehmen, das seit Jahrzehnten Infrastrukturanlagen in den Bereichen Energie, Verkehr und Umwelt plant und realisiert. Für den Standort Luzern suchen wir eine Projektleiterin oder einen Projektleiter Wasserbau, die oder der Projekte von der ersten Idee bis zur Realisierung führen will. Ihre Aufgaben Sie steigen nicht am ersten Tag mit voller Projektlast ein. Nach einer Einarbeitung übernehmen Sie die Leitung eigener Projekte im Fluss- und Wasserbau, vorwiegend im Hochwasserschutz und in der Revitalisierung. Sie begleiten Ihre Projekte durch alle Phasen: Machbarkeitsstudie, Projektierung, Realisierung. Sie bearbeiten Fragestellungen rund um Gewässerräume und entwickeln Lösungen, die konstruktiv tragen und ökologisch Bestand haben. Sie koordinieren interdisziplinäre Projektteams. Sie sind die Ansprechperson der Bauherrschaft, beraten sie und vertreten ihre Interessen im Projekt. Sie verantwo",
+    "requirements": [
+      "Project Management"
+    ],
+    "responsibilities": [],
+    "status": "Nueva",
+    "extractedAt": "2026-12-02 05:45",
+    "isVerified": true,
+    "verificationStatus": "Vigente y Verificada",
+    "matchedKeywords": [
+      "umwelt"
     ]
   }
 ]
