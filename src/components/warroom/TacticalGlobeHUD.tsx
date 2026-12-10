@@ -384,9 +384,9 @@ export const TacticalGlobeHUD: React.FC<TacticalGlobeHUDProps> = ({ onDeploySect
     // 10.5 Energy Flight Beams connecting hubs (Bilbao <-> Kiel, Bilbao <-> Paris, Bilbao <-> Santiago)
     const flightGroup = new THREE.Group();
     const arcPairs = [
-      { from: 0, to: 1, color: 0x10b981 }, // Bilbao <-> Kiel
-      { from: 0, to: 5, color: 0xfbbf24 }, // Bilbao <-> Paris
-      { from: 0, to: 6, color: 0x38bdf8 }, // Bilbao <-> Santiago
+      { from: 0, to: 1, color: 0x10b981 }, // Bilbao <-> Potsdam
+      { from: 0, to: 4, color: 0xfbbf24 }, // Bilbao <-> Paris
+      { from: 0, to: 5, color: 0x38bdf8 }, // Bilbao <-> Santiago
     ];
 
     interface BeamArc {
@@ -401,6 +401,7 @@ export const TacticalGlobeHUD: React.FC<TacticalGlobeHUDProps> = ({ onDeploySect
     arcPairs.forEach((pair, pIdx) => {
       const fromM = ATTRACTIVE_OFFERS[pair.from];
       const toM = ATTRACTIVE_OFFERS[pair.to];
+      if (!fromM || !toM) return;
       const posA = latLngToVector3(fromM.lat, fromM.lon, earthRadius * 1.002);
       const posB = latLngToVector3(toM.lat, toM.lon, earthRadius * 1.002);
 
@@ -599,7 +600,7 @@ export const TacticalGlobeHUD: React.FC<TacticalGlobeHUDProps> = ({ onDeploySect
     <div 
       className="relative overflow-hidden rounded-3xl border border-slate-200/90 dark:border-slate-800 bg-white/95 dark:bg-[#0c1322]/95 p-6 sm:p-8 shadow-xl text-slate-800 dark:text-slate-100 font-sans transition-colors"
       style={{
-        backgroundImage: `linear-gradient(to right, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.90) 45%, rgba(255, 255, 255, 0.76) 100%), url('/sunset_clouds_sky.jpg')`,
+        backgroundImage: `linear-gradient(to right, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.90) 45%, rgba(255, 255, 255, 0.76) 100%), url('${resolveAsset('sunset_clouds_sky.jpg')}')`,
         backgroundSize: 'cover',
         backgroundPosition: 'center'
       }}
