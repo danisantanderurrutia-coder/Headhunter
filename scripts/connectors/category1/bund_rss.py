@@ -37,6 +37,9 @@ class BundRssConnector(BaseConnector):
     category = "Category 1 - RSS XML"
     URL = "https://www.service.bund.de/Content/Globals/Functions/RSSFeed/RSSGenerator_Stellen.xml"
 
+    def __init__(self, timeout: int = 45):
+        super().__init__(timeout=timeout)
+
     def scrape(self) -> list:
         offers = []
         try:

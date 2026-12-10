@@ -26,7 +26,12 @@ from email.mime.text import MIMEText
 import urllib.request
 import urllib.error
 import xml.etree.ElementTree as ET
-from datetime import datetime
+from datetime import datetime, timezone, timedelta
+
+try:
+    from zoneinfo import ZoneInfo
+except ImportError:
+    ZoneInfo = None
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from connectors.base import is_deadline_expired, parse_deadline, EXCLUDED_ROLE_PATTERNS, matches_profile_strictly, is_location_europe
@@ -237,7 +242,7 @@ def fetch_bund_rss_jobs(keywords: list):
     matched = []
 
     try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
+        with urllib.request.urlopen(req, timeout=45) as resp:
             data = resp.read()
             root = ET.fromstring(data)
             items = root.findall(".//item")
@@ -292,12 +297,18 @@ def fetch_bund_rss_jobs(keywords: list):
     return matched
 
 
-def get_verified_live_slice(offers: list, limit: int = 6) -> list:
-    """Select up to `limit` offers ensuring each link is active, stopping early to avoid delays."""
+def get_verified_live_slice(offers: list, limit: int = 6, seen_keys: set = None) -> list:
+    """Select up to `limit` deduplicated offers ensuring each link is active, stopping early to avoid delays."""
     verified = []
+    if seen_keys is None:
+        seen_keys = set()
     for o in offers:
         url = o.get("url")
+        dedup_key = (o.get("title", "").strip().lower(), o.get("company", "").strip().lower())
+        if dedup_key in seen_keys:
+            continue
         if url and is_url_live(url, timeout=3):
+            seen_keys.add(dedup_key)
             verified.append(o)
             if len(verified) >= limit:
                 break
@@ -307,11 +318,12 @@ def get_verified_live_slice(offers: list, limit: int = 6) -> list:
 def build_html_digest(recipient: str, academic_dach: list, climate_tech: list, basque_offers: list, bund_rss_offers: list, intl_offers: list, run_date: str) -> str:
     """Generate a multi-theater, responsive HTML email digest with 100% verified live URLs."""
     # Pre-flight verify URLs lazily with early exit (Curated executive volume: 10-12 total max)
-    live_academic = get_verified_live_slice(academic_dach, limit=4)
-    live_climate = get_verified_live_slice(climate_tech, limit=3)
-    live_bund = get_verified_live_slice(bund_rss_offers, limit=3)
-    live_basque = get_verified_live_slice(basque_offers, limit=2)
-    live_intl = get_verified_live_slice(intl_offers, limit=2)
+    seen_keys = set()
+    live_academic = get_verified_live_slice(academic_dach, limit=4, seen_keys=seen_keys)
+    live_climate = get_verified_live_slice(climate_tech, limit=3, seen_keys=seen_keys)
+    live_bund = get_verified_live_slice(bund_rss_offers, limit=3, seen_keys=seen_keys)
+    live_basque = get_verified_live_slice(basque_offers, limit=2, seen_keys=seen_keys)
+    live_intl = get_verified_live_slice(intl_offers, limit=2, seen_keys=seen_keys)
 
     total_offers = len(live_academic) + len(live_climate) + len(live_basque) + len(live_bund) + len(live_intl)
 
@@ -466,7 +478,7 @@ def send_via_resend(api_key: str, recipient: str, subject: str, html_content: st
     }
     req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=headers, method="POST")
     try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
+        with urllib.request.urlopen(req, timeout=45) as resp:
             res = json.loads(resp.read().decode("utf-8"))
             print(f"[✓] Email enviado con éxito vía Resend (ID: {res.get('id', 'ok')})")
             return True
@@ -541,7 +553,12 @@ def main():
         sys.exit(0)
 
     recipient = args.to
-    now_str = datetime.now().strftime("%d de %B de %Y a las 09:00 CEST")
+    if ZoneInfo:
+        now_local = datetime.now(ZoneInfo("Europe/Madrid"))
+    else:
+        now_local = datetime.now(timezone(timedelta(hours=1)))
+    tz_label = now_local.strftime("%Z") or "CET"
+    now_str = now_local.strftime(f"%d/%m/%Y a las %H:%M {tz_label}")
 
     print("==================================================")
     print("🚀 Job Search OS - Pipeline de Alertas Matutinas")
@@ -559,7 +576,8 @@ def main():
 
     # 3. Build Multi-theater HTML Digest (100% verified live links)
     html_content = build_html_digest(recipient, academic_dach, climate_tech, basque_offers, rss_matches, intl_offers, now_str)
-    subject = f"🎯 [Empleo 9:00 AM] Convocatorias Verificadas: DACH, Climate-Tech & Alemania"
+    date_tag = now_local.strftime("%d/%m")
+    subject = f"🎯 [Job Search OS • {date_tag}] Convocatorias Verificadas: Europa, DACH & Climate-Tech"
 
     # 4. Save local preview
     preview_path = os.path.join(os.path.dirname(__file__), "latest_job_digest.html")
@@ -571,7 +589,7 @@ def main():
         print("[*] Modo --preview-only activado. No se realiza envío de red.")
         return
 
-    # 5. Dispatch real email
+    # 5. Dispatch real email (prefer Gmail SMTP so it lands directly in Primary inbox, fallback to Resend)
     resend_api_key = os.getenv("RESEND_API_KEY")
     smtp_user = os.getenv("SMTP_USER") or os.getenv("ALERT_RECIPIENT_EMAIL") or DEFAULT_RECIPIENT
     smtp_pass = os.getenv("SMTP_PASS")
@@ -579,11 +597,11 @@ def main():
     smtp_port = int(os.getenv("SMTP_PORT", "587"))
 
     delivered = False
-    if resend_api_key:
-        delivered = send_via_resend(resend_api_key, recipient, subject, html_content)
-    elif smtp_user and smtp_pass:
+    if smtp_user and smtp_pass:
         delivered = send_via_smtp(smtp_host, smtp_port, smtp_user, smtp_pass, recipient, subject, html_content)
-    else:
+    if not delivered and resend_api_key:
+        delivered = send_via_resend(resend_api_key, recipient, subject, html_content)
+    if not delivered and not resend_api_key and not (smtp_user and smtp_pass):
         print("[!] No se detectaron credenciales RESEND_API_KEY ni SMTP_USER/SMTP_PASS en variables de entorno.")
         print(f"    El archivo local {preview_path} contiene el correo renderizado completo.")
         return

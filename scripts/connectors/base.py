@@ -91,9 +91,11 @@ EXCLUDED_ROLE_PATTERNS = [
     # Executive & high-management seniority
     r"\bdirector\b", r"\bhead\s+of\b", r"\bvp\b", r"\bvice\s+president\b",
     r"\bmanaging\s+director\b", r"\bchief\b", r"\bc-level\b",
-    # Pre-Master / Student / Non-graduate internships
+    # Pre-Master / Student / Non-graduate internships & theses / vocational
     r"\binternship\b", r"\bintern\b", r"\bpraktik\w*\b", r"\bworking\s+student\b",
     r"\bwerkstudent\w*\b", r"\bstudentische\s+hilfskraft\b", r"\bstudents\s*&\s*interns\b",
+    r"\bmaster\s+thesis\b", r"\bmasterarbeit\b", r"\bbachelor\s+thesis\b", r"\bbachelorarbeit\b",
+    r"\bausbildung\b", r"\bumwelttechnolog\w*\b", r"\bfh-diplom\s*/\s*bachelor\b",
     # Generic speculative talent pools
     r"\bwork\s+with\s+us\b", r"\bspontanbewerbung\b", r"\binitiativbewerbung\b",
     # Administrative, Secretarial, Office Management
@@ -112,7 +114,7 @@ EXCLUDED_ROLE_PATTERNS = [
     # Sales, Account Exec, Business Development, Product & Finance
     r"\baccount\s+executive\b", r"\bsales\b", r"\bventas\b", r"\bvertrieb\b",
     r"\bcustomer\s+success\b", r"\bbusiness\s+development\b", r"\baccount\s+manager\b",
-    r"\bpartnerships?\s+lead\b", r"\bmarketing\b", r"\btax\b", r"\bpresales\b", r"\bpre-sales\b",
+    r"\bdeal\s+desk\b", r"\bpartnerships?\s+lead\b", r"\bmarketing\b", r"\btax\b", r"\bpresales\b", r"\bpre-sales\b",
     r"\bcorporate\s+finance\b", r"\bfinancial\b", r"\bfinance\b", r"\bcompensation\b",
     r"\bcustomer\s+support\b", r"\bcall\s+center\b",
     # Exclude standard insurance sales / underwriting while preserving Catastrophe Risk Modeling
@@ -303,7 +305,7 @@ class BaseConnector:
     name: str = "Base"
     category: str = "Generic"
 
-    def __init__(self, timeout: int = 15):
+    def __init__(self, timeout: int = 35):
         self.timeout = timeout
         self.headers = DEFAULT_HEADERS.copy()
 

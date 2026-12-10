@@ -201,10 +201,13 @@ def main():
             seen_urls.add(url)
             unique_offers.append(o)
 
-    # 5. Atomic persist to public/data/jobs.json
-    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
-    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
-        json.dump(unique_offers, f, ensure_ascii=False, indent=2)
+    # 5. Atomic persist to public/data/jobs.json (preserve existing cache if all fetches fail)
+    if unique_offers:
+        os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
+        with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
+            json.dump(unique_offers, f, ensure_ascii=False, indent=2)
+    else:
+        print("[!] Advertencia: 0 ofertas obtenidas; se conserva public/data/jobs.json previo.")
 
     print(f"\n=======================================================")
     print(f"=== Ingesta completada con éxito.")
